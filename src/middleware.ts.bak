@@ -1,0 +1,32 @@
+import { NextResponse } from 'next/server'
+import type { NextRequest } from 'next/server'
+
+export function middleware(req: NextRequest) {
+  const token = req.cookies.get('sb-access-token')?.value
+  const url = req.nextUrl.clone()
+
+  const isAuthRoute =
+    url.pathname.startsWith('/login') || url.pathname.startsWith('/api/auth')
+
+  // 🔐 Si NO hay token y NO está en /login → redirige a login
+  if (!token && !isAuthRoute) {
+    url.pathname = '/login'
+    return NextResponse.redirect(url)
+  }
+
+  // 🚪 Si hay token y el usuario intenta entrar a /login → redirige a /dashboard
+  if (token && url.pathname === '/login') {
+    url.pathname = '/dashboard'
+    return NextResponse.redirect(url)
+  }
+
+  return NextResponse.next()
+}
+
+// ⛔️ ¡Clave!: NO interceptar assets/estáticos ni salud
+export const config = {
+  matcher: [
+    // Todo excepto: _next, estáticos, favicon/robots/sitemap y health
+    '/((?!_next|favicon.ico|robots.txt|sitemap.xml|api/health|.*\\.(?:png|jpg|jpeg|gif|svg|ico|css|js|map|txt|webp|woff|woff2|ttf)$).*)',
+  ],
+}

@@ -1,0 +1,744 @@
+@import "tailwindcss";
+
+@plugin "tailwindcss-animate";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+}
+
+:root {
+  --brand-primary: #4B938C;
+  --brand-secondary: #2B4255;
+  --brand-tertiary: #85D3C4;
+  --brand-canvas: #FBF9ED;
+  --brand-fill-soft: color-mix(in srgb, var(--brand-primary) 12%, white);
+  --brand-fill-muted: color-mix(in srgb, var(--brand-tertiary) 28%, white);
+  --brand-fill-strong: color-mix(in srgb, var(--brand-primary) 82%, black);
+  --brand-border-muted: color-mix(in srgb, var(--brand-secondary) 16%, white);
+  --brand-border-strong: color-mix(in srgb, var(--brand-primary) 28%, white);
+  --brand-anchor-surface: var(--brand-secondary);
+  --brand-primary-foreground: var(--brand-canvas);
+  --brand-secondary-foreground: var(--brand-canvas);
+  --brand-tertiary-foreground: var(--brand-secondary);
+  --brand-anchor-foreground: var(--brand-secondary-foreground);
+  --brand-chart-1: var(--brand-primary);
+  --brand-chart-2: var(--brand-secondary);
+  --brand-chart-3: var(--brand-tertiary);
+  --brand-chart-4: color-mix(in srgb, var(--brand-primary) 70%, var(--brand-secondary));
+  --brand-chart-5: color-mix(in srgb, var(--brand-tertiary) 55%, var(--brand-secondary));
+  --brand-chart-6: color-mix(in srgb, var(--brand-primary) 48%, var(--brand-canvas));
+  --brand-chart-7: color-mix(in srgb, var(--brand-secondary) 38%, white);
+  --brand-grid-line: color-mix(in srgb, var(--brand-secondary) 10%, white);
+  --brand-shadow-soft: 0 10px 24px color-mix(in srgb, var(--brand-secondary) 9%, transparent);
+  --brand-shadow-medium: 0 18px 40px color-mix(in srgb, var(--brand-secondary) 10%, transparent);
+  --brand-shadow-strong: 0 24px 60px color-mix(in srgb, var(--brand-secondary) 14%, transparent);
+  --brand-shadow-overlay: 0 16px 40px color-mix(in srgb, var(--brand-secondary) 14%, transparent);
+  --radius: 0.625rem;
+  --background: var(--brand-canvas);
+  --foreground: var(--brand-secondary);
+  --card: color-mix(in srgb, white 82%, var(--brand-canvas));
+  --card-foreground: var(--brand-secondary);
+  --popover: #ffffff;
+  --popover-foreground: var(--brand-secondary);
+  --primary: var(--brand-primary);
+  --primary-foreground: var(--brand-primary-foreground);
+  --secondary: color-mix(in srgb, var(--brand-tertiary) 26%, white);
+  --secondary-foreground: var(--brand-secondary);
+  --muted: color-mix(in srgb, var(--brand-canvas) 74%, white);
+  --muted-foreground: color-mix(in srgb, var(--brand-secondary) 70%, white);
+  --accent: color-mix(in srgb, var(--brand-primary) 14%, white);
+  --accent-foreground: var(--brand-secondary);
+  --destructive: #c2515b;
+  --destructive-foreground: #ffffff;
+  --border: color-mix(in srgb, var(--brand-secondary) 14%, white);
+  --input: color-mix(in srgb, var(--brand-secondary) 16%, white);
+  --ring: color-mix(in srgb, var(--brand-primary) 68%, white);
+  --chart-1: var(--brand-primary);
+  --chart-2: var(--brand-secondary);
+  --chart-3: var(--brand-tertiary);
+  --chart-4: color-mix(in srgb, var(--brand-primary) 55%, var(--brand-canvas));
+  --chart-5: color-mix(in srgb, var(--brand-secondary) 45%, var(--brand-tertiary));
+  --sidebar: color-mix(in srgb, white 92%, var(--brand-canvas));
+  --sidebar-foreground: var(--brand-secondary);
+  --sidebar-primary: var(--brand-primary);
+  --sidebar-primary-foreground: var(--brand-primary-foreground);
+  --sidebar-accent: color-mix(in srgb, var(--brand-primary) 12%, white);
+  --sidebar-accent-foreground: var(--brand-secondary);
+  --sidebar-border: color-mix(in srgb, var(--brand-secondary) 12%, white);
+  --sidebar-ring: var(--brand-primary);
+}
+
+.dark {
+  --brand-fill-soft: color-mix(in srgb, var(--brand-primary) 20%, var(--brand-secondary));
+  --brand-fill-muted: color-mix(in srgb, var(--brand-tertiary) 16%, var(--brand-secondary));
+  --brand-fill-strong: color-mix(in srgb, var(--brand-primary) 62%, black);
+  --brand-border-muted: color-mix(in srgb, var(--brand-canvas) 12%, transparent);
+  --brand-border-strong: color-mix(in srgb, var(--brand-tertiary) 28%, var(--brand-secondary));
+  --brand-anchor-surface: color-mix(in srgb, var(--brand-secondary) 88%, black);
+  --brand-primary-foreground: var(--brand-secondary);
+  --brand-secondary-foreground: color-mix(in srgb, var(--brand-canvas) 92%, white);
+  --brand-tertiary-foreground: var(--brand-secondary);
+  --brand-anchor-foreground: var(--brand-secondary-foreground);
+  --brand-grid-line: color-mix(in srgb, var(--brand-canvas) 12%, transparent);
+  --brand-shadow-soft: 0 10px 24px color-mix(in srgb, black 24%, transparent);
+  --brand-shadow-medium: 0 18px 40px color-mix(in srgb, black 34%, transparent);
+  --brand-shadow-strong: 0 24px 60px color-mix(in srgb, black 42%, transparent);
+  --brand-shadow-overlay: 0 18px 44px color-mix(in srgb, black 48%, transparent);
+  --background: color-mix(in srgb, var(--brand-secondary) 92%, black);
+  --foreground: color-mix(in srgb, var(--brand-canvas) 92%, white);
+  --card: color-mix(in srgb, var(--brand-secondary) 84%, black);
+  --card-foreground: color-mix(in srgb, var(--brand-canvas) 92%, white);
+  --popover: color-mix(in srgb, var(--brand-secondary) 80%, black);
+  --popover-foreground: color-mix(in srgb, var(--brand-canvas) 92%, white);
+  --primary: var(--brand-tertiary);
+  --primary-foreground: var(--brand-primary-foreground);
+  --secondary: color-mix(in srgb, var(--brand-secondary) 76%, black);
+  --secondary-foreground: color-mix(in srgb, var(--brand-canvas) 90%, white);
+  --muted: color-mix(in srgb, var(--brand-secondary) 72%, black);
+  --muted-foreground: color-mix(in srgb, var(--brand-canvas) 62%, white);
+  --accent: color-mix(in srgb, var(--brand-primary) 24%, var(--brand-secondary));
+  --accent-foreground: color-mix(in srgb, var(--brand-canvas) 92%, white);
+  --destructive: #db7180;
+  --destructive-foreground: #ffffff;
+  --border: color-mix(in srgb, var(--brand-canvas) 10%, transparent);
+  --input: color-mix(in srgb, var(--brand-canvas) 14%, transparent);
+  --ring: color-mix(in srgb, var(--brand-tertiary) 80%, white);
+  --chart-1: var(--brand-tertiary);
+  --chart-2: color-mix(in srgb, var(--brand-primary) 82%, white);
+  --chart-3: color-mix(in srgb, var(--brand-canvas) 78%, white);
+  --chart-4: color-mix(in srgb, var(--brand-primary) 55%, var(--brand-canvas));
+  --chart-5: color-mix(in srgb, var(--brand-tertiary) 45%, var(--brand-primary));
+  --sidebar: color-mix(in srgb, var(--brand-secondary) 88%, black);
+  --sidebar-foreground: color-mix(in srgb, var(--brand-canvas) 92%, white);
+  --sidebar-primary: var(--brand-tertiary);
+  --sidebar-primary-foreground: var(--brand-primary-foreground);
+  --sidebar-accent: color-mix(in srgb, var(--brand-primary) 24%, var(--brand-secondary));
+  --sidebar-accent-foreground: color-mix(in srgb, var(--brand-canvas) 92%, white);
+  --sidebar-border: color-mix(in srgb, var(--brand-canvas) 10%, transparent);
+  --sidebar-ring: var(--brand-tertiary);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .brand-surface {
+    background-color: color-mix(in srgb, white 82%, var(--brand-canvas)) !important;
+    border-color: var(--brand-border-muted) !important;
+    color: var(--brand-secondary) !important;
+  }
+
+  .brand-surface-muted {
+    background-color: var(--brand-fill-muted) !important;
+    border-color: var(--brand-border-muted) !important;
+    color: var(--brand-secondary) !important;
+  }
+
+  .brand-surface-soft {
+    background-color: var(--brand-fill-soft) !important;
+    border-color: var(--brand-border-strong) !important;
+    color: var(--brand-secondary) !important;
+  }
+
+  .brand-anchor {
+    background-color: var(--brand-anchor-surface) !important;
+    border-color: var(--brand-anchor-surface) !important;
+    color: var(--brand-anchor-foreground) !important;
+  }
+
+  .brand-primary-solid {
+    background-color: var(--brand-primary) !important;
+    border-color: var(--brand-primary) !important;
+    color: var(--brand-primary-foreground) !important;
+  }
+
+  .brand-primary-soft {
+    background-color: color-mix(in srgb, var(--brand-primary) 14%, white) !important;
+    border-color: var(--brand-border-strong) !important;
+    color: var(--brand-secondary) !important;
+  }
+
+  .brand-anchor-soft {
+    background-color: color-mix(in srgb, var(--brand-secondary) 10%, white) !important;
+    border-color: var(--brand-border-muted) !important;
+    color: var(--brand-secondary) !important;
+  }
+
+  .brand-accent-gradient {
+    background-image: linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--brand-primary) 14%, white),
+      color-mix(in srgb, var(--brand-tertiary) 30%, white)
+    ) !important;
+    border-color: var(--brand-border-muted) !important;
+    color: var(--brand-secondary) !important;
+  }
+
+  .brand-anchor-gradient {
+    background-image: linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--brand-secondary) 96%, black),
+      color-mix(in srgb, var(--brand-secondary) 82%, var(--brand-primary))
+    ) !important;
+    border-color: color-mix(in srgb, var(--brand-canvas) 10%, transparent) !important;
+    color: var(--brand-anchor-foreground) !important;
+  }
+
+  .brand-icon-chip {
+    background-color: var(--brand-primary) !important;
+    color: var(--brand-primary-foreground) !important;
+    box-shadow: var(--brand-shadow-soft) !important;
+  }
+
+  .brand-icon-chip-soft {
+    background-color: var(--brand-fill-soft) !important;
+    border: 1px solid var(--brand-border-strong) !important;
+    color: var(--brand-secondary) !important;
+  }
+
+  .brand-icon-chip-muted {
+    background-color: var(--brand-fill-muted) !important;
+    border: 1px solid var(--brand-border-muted) !important;
+    color: var(--brand-secondary) !important;
+  }
+
+  .brand-field {
+    background-color: color-mix(in srgb, var(--brand-canvas) 84%, white) !important;
+    border: 1px solid var(--border) !important;
+    color: var(--brand-secondary) !important;
+  }
+
+  .brand-field::placeholder {
+    color: var(--muted-foreground) !important;
+  }
+
+  .brand-field:hover {
+    border-color: var(--brand-border-strong) !important;
+  }
+
+  .brand-field:focus,
+  .brand-field:focus-visible {
+    border-color: var(--brand-primary) !important;
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--brand-primary) 16%, white) !important;
+    outline: none !important;
+  }
+
+  .brand-shadow-soft {
+    box-shadow: var(--brand-shadow-soft) !important;
+  }
+
+  .brand-shadow-medium {
+    box-shadow: var(--brand-shadow-medium) !important;
+  }
+
+  .brand-shadow-strong {
+    box-shadow: var(--brand-shadow-strong) !important;
+  }
+
+  .shadow-sm,
+  .shadow {
+    box-shadow: var(--brand-shadow-soft) !important;
+  }
+
+  .shadow-md,
+  .shadow-lg {
+    box-shadow: var(--brand-shadow-medium) !important;
+  }
+
+  .shadow-xl,
+  .shadow-2xl {
+    box-shadow: var(--brand-shadow-strong) !important;
+  }
+
+  .hover\:shadow-sm:hover,
+  .hover\:shadow:hover {
+    box-shadow: var(--brand-shadow-soft) !important;
+  }
+
+  .hover\:shadow-md:hover,
+  .hover\:shadow-lg:hover {
+    box-shadow: var(--brand-shadow-medium) !important;
+  }
+
+  .hover\:shadow-xl:hover,
+  .hover\:shadow-2xl:hover {
+    box-shadow: var(--brand-shadow-strong) !important;
+  }
+
+  .bg-blue-50\/50,
+  .bg-sky-50\/50,
+  .bg-indigo-50\/50,
+  .bg-violet-50\/50,
+  .bg-purple-50\/50,
+  .bg-pink-50\/50 {
+    background-color: color-mix(in srgb, var(--brand-primary) 12%, white) !important;
+  }
+
+  .bg-blue-50\/70,
+  .bg-indigo-50\/70,
+  .bg-violet-50\/70,
+  .bg-purple-50\/70 {
+    background-color: color-mix(in srgb, var(--brand-primary) 18%, white) !important;
+  }
+
+  .bg-blue-100\/90,
+  .bg-indigo-100\/90,
+  .bg-violet-100\/90,
+  .bg-purple-100\/90 {
+    background-color: color-mix(in srgb, var(--brand-primary) 22%, white) !important;
+  }
+
+  .bg-emerald-50,
+  .bg-emerald-100,
+  .bg-teal-50,
+  .bg-teal-100 {
+    background-color: color-mix(in srgb, var(--brand-tertiary) 26%, white) !important;
+  }
+
+  .bg-emerald-50\/50,
+  .bg-emerald-100\/50,
+  .bg-teal-50\/50,
+  .bg-teal-100\/50 {
+    background-color: color-mix(in srgb, var(--brand-tertiary) 22%, white) !important;
+  }
+
+  .bg-emerald-100\/80,
+  .bg-teal-100\/80 {
+    background-color: color-mix(in srgb, var(--brand-tertiary) 30%, white) !important;
+  }
+
+  .bg-blue-50,
+  .bg-sky-50,
+  .bg-indigo-50,
+  .bg-violet-50,
+  .bg-purple-50,
+  .bg-pink-50 {
+    background-color: color-mix(in srgb, var(--brand-primary) 10%, white) !important;
+  }
+
+  .bg-blue-100,
+  .bg-sky-100,
+  .bg-indigo-100,
+  .bg-violet-100,
+  .bg-purple-100 {
+    background-color: color-mix(in srgb, var(--brand-primary) 18%, white) !important;
+  }
+
+  :is(
+    .bg-blue-600,
+    .bg-blue-700,
+    .bg-sky-500,
+    .bg-sky-600,
+    .bg-cyan-500,
+    .bg-indigo-600,
+    .bg-indigo-700,
+    .bg-violet-500,
+    .bg-violet-600,
+    .bg-purple-600,
+    .bg-emerald-500,
+    .bg-emerald-600,
+    .bg-emerald-700,
+    .bg-teal-600,
+    .bg-teal-700
+  ) {
+    background-color: var(--brand-primary) !important;
+    color: var(--brand-primary-foreground) !important;
+  }
+
+  :is(
+    .bg-blue-600,
+    .bg-blue-700,
+    .bg-sky-500,
+    .bg-sky-600,
+    .bg-cyan-500,
+    .bg-indigo-600,
+    .bg-indigo-700,
+    .bg-violet-500,
+    .bg-violet-600,
+    .bg-purple-600,
+    .bg-emerald-500,
+    .bg-emerald-600,
+    .bg-emerald-700,
+    .bg-teal-600,
+    .bg-teal-700
+  ) :is(
+    .text-white,
+    .text-white\/90,
+    .text-white\/80,
+    .text-blue-100,
+    .text-blue-100\/80,
+    .text-indigo-100,
+    .text-indigo-100\/80,
+    .text-sky-100,
+    .text-sky-100\/80,
+    .text-emerald-100,
+    .text-emerald-100\/80
+  ) {
+    color: inherit !important;
+  }
+
+  .hover\:bg-blue-50:hover,
+  .hover\:bg-sky-50:hover,
+  .hover\:bg-indigo-50:hover,
+  .hover\:bg-violet-50:hover,
+  .hover\:bg-purple-50:hover,
+  .hover\:bg-emerald-50:hover,
+  .hover\:bg-teal-50:hover {
+    background-color: color-mix(in srgb, var(--brand-primary) 10%, white) !important;
+  }
+
+  .hover\:bg-blue-100:hover,
+  .hover\:bg-sky-100:hover,
+  .hover\:bg-indigo-100:hover,
+  .hover\:bg-violet-100:hover,
+  .hover\:bg-purple-100:hover,
+  .hover\:bg-emerald-100:hover,
+  .hover\:bg-teal-100:hover {
+    background-color: color-mix(in srgb, var(--brand-primary) 18%, white) !important;
+  }
+
+  .hover\:bg-blue-600:hover,
+  .hover\:bg-blue-700:hover,
+  .hover\:bg-sky-500:hover,
+  .hover\:bg-sky-600:hover,
+  .hover\:bg-indigo-600:hover,
+  .hover\:bg-indigo-700:hover,
+  .hover\:bg-violet-600:hover,
+  .hover\:bg-purple-600:hover,
+  .hover\:bg-emerald-600:hover,
+  .hover\:bg-emerald-700:hover,
+  .hover\:bg-teal-600:hover {
+    background-color: color-mix(in srgb, var(--brand-primary) 88%, black) !important;
+  }
+
+  .text-blue-500,
+  .text-blue-600,
+  .text-blue-700,
+  .text-blue-800,
+  .text-blue-400,
+  .text-sky-400,
+  .text-sky-500,
+  .text-sky-600,
+  .text-sky-700,
+  .text-cyan-500,
+  .text-cyan-600,
+  .text-cyan-700,
+  .text-violet-500,
+  .text-violet-600,
+  .text-violet-700,
+  .text-purple-600,
+  .text-purple-700,
+  .text-purple-800,
+  .text-purple-400,
+  .text-pink-600,
+  .text-pink-700 {
+    color: var(--brand-primary) !important;
+  }
+
+  .text-indigo-500,
+  .text-indigo-600,
+  .text-indigo-700,
+  .text-indigo-800,
+  .text-emerald-500,
+  .text-emerald-600,
+  .text-emerald-700,
+  .text-emerald-800,
+  .text-emerald-900,
+  .text-teal-500,
+  .text-teal-600,
+  .text-teal-700,
+  .text-teal-800,
+  .text-teal-900 {
+    color: var(--brand-secondary) !important;
+  }
+
+  .border-blue-100,
+  .border-blue-200,
+  .border-blue-300,
+  .border-sky-100,
+  .border-sky-200,
+  .border-sky-300,
+  .border-indigo-100,
+  .border-indigo-200,
+  .border-indigo-300,
+  .border-violet-100,
+  .border-violet-200,
+  .border-violet-300,
+  .border-purple-100,
+  .border-purple-200,
+  .border-emerald-100,
+  .border-emerald-200,
+  .border-emerald-300,
+  .border-teal-100,
+  .border-teal-200,
+  .border-teal-300 {
+    border-color: color-mix(in srgb, var(--brand-primary) 22%, white) !important;
+  }
+
+  .hover\:border-blue-200:hover,
+  .hover\:border-indigo-200:hover,
+  .hover\:border-sky-200:hover,
+  .hover\:border-violet-200:hover,
+  .hover\:border-purple-200:hover,
+  .hover\:border-emerald-200:hover,
+  .hover\:border-teal-200:hover {
+    border-color: color-mix(in srgb, var(--brand-primary) 32%, white) !important;
+  }
+
+  .bg-slate-50,
+  .bg-slate-100,
+  .bg-gray-50,
+  .bg-gray-100 {
+    background-color: color-mix(in srgb, var(--brand-canvas) 72%, white) !important;
+  }
+
+  .border-slate-100,
+  .border-slate-200,
+  .border-slate-300,
+  .border-gray-100,
+  .border-gray-200,
+  .border-gray-300 {
+    border-color: var(--border) !important;
+  }
+
+  .text-slate-300,
+  .text-slate-400,
+  .text-slate-500,
+  .text-gray-400,
+  .text-gray-500 {
+    color: var(--muted-foreground) !important;
+  }
+
+  .text-slate-600,
+  .text-slate-700,
+  .text-slate-800,
+  .text-slate-900,
+  .text-zinc-500,
+  .text-zinc-600,
+  .text-zinc-700,
+  .text-zinc-800,
+  .text-zinc-900,
+  .text-gray-600,
+  .text-gray-700,
+  .text-gray-800,
+  .text-gray-900 {
+    color: var(--brand-secondary) !important;
+  }
+
+  .hover\:text-blue-600:hover,
+  .hover\:text-blue-700:hover,
+  .hover\:text-indigo-700:hover,
+  .hover\:text-sky-700:hover,
+  .hover\:text-violet-700:hover,
+  .hover\:text-purple-700:hover,
+  .hover\:text-emerald-700:hover,
+  .hover\:text-teal-700:hover {
+    color: var(--brand-primary) !important;
+  }
+
+  .hover\:text-gray-900:hover,
+  .hover\:text-slate-900:hover {
+    color: var(--brand-secondary) !important;
+  }
+
+  .text-orange-600,
+  .text-orange-700,
+  .text-orange-800 {
+    color: var(--brand-secondary) !important;
+  }
+
+  .bg-orange-50,
+  .bg-orange-100 {
+    background-color: color-mix(in srgb, var(--brand-tertiary) 22%, white) !important;
+  }
+
+  .bg-cyan-50,
+  .bg-cyan-100 {
+    background-color: color-mix(in srgb, var(--brand-tertiary) 24%, white) !important;
+  }
+
+  .border-orange-100,
+  .border-orange-200 {
+    border-color: color-mix(in srgb, var(--brand-primary) 22%, white) !important;
+  }
+
+  .border-cyan-100,
+  .border-cyan-200 {
+    border-color: color-mix(in srgb, var(--brand-primary) 22%, white) !important;
+  }
+
+  .ring-blue-100,
+  .ring-blue-200,
+  .ring-indigo-100,
+  .ring-violet-100,
+  .ring-violet-200,
+  .ring-emerald-100,
+  .ring-emerald-200,
+  .ring-teal-100 {
+    --tw-ring-color: color-mix(in srgb, var(--brand-primary) 18%, white) !important;
+  }
+
+  .from-blue-50,
+  .from-sky-50,
+  .from-indigo-50,
+  .from-violet-50,
+  .from-purple-50,
+  .from-pink-50,
+  .from-emerald-50,
+  .from-teal-50 {
+    --tw-gradient-from: color-mix(in srgb, var(--brand-tertiary) 20%, white) var(--tw-gradient-from-position) !important;
+    --tw-gradient-to: color-mix(in srgb, var(--brand-tertiary) 0%, transparent) var(--tw-gradient-to-position) !important;
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-from), var(--tw-gradient-to)) !important;
+  }
+
+  .to-blue-50,
+  .to-sky-50,
+  .to-indigo-50,
+  .to-violet-50,
+  .to-purple-50,
+  .to-pink-50,
+  .to-emerald-50,
+  .to-teal-50 {
+    --tw-gradient-to: color-mix(in srgb, var(--brand-canvas) 74%, white) var(--tw-gradient-to-position) !important;
+  }
+
+  .from-blue-500,
+  .from-indigo-500,
+  .from-indigo-600,
+  .from-violet-500,
+  .from-purple-600,
+  .from-emerald-500,
+  .from-blue-600 {
+    --tw-gradient-from: var(--brand-primary) var(--tw-gradient-from-position) !important;
+    --tw-gradient-to: color-mix(in srgb, var(--brand-primary) 0%, transparent) var(--tw-gradient-to-position) !important;
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-from), var(--tw-gradient-to)) !important;
+  }
+
+  .to-blue-600,
+  .to-indigo-600,
+  .to-purple-600,
+  .to-purple-700,
+  .to-teal-600 {
+    --tw-gradient-to: var(--brand-secondary) var(--tw-gradient-to-position) !important;
+  }
+
+  .shadow-violet-500\/10,
+  .shadow-violet-500\/25,
+  .shadow-violet-500\/30,
+  .shadow-blue-500\/20,
+  .shadow-blue-500\/30,
+  .shadow-sky-500\/20,
+  .shadow-emerald-500\/5,
+  .shadow-emerald-500\/20,
+  .shadow-emerald-500\/30,
+  .shadow-purple-500\/10,
+  .shadow-blue-100,
+  .shadow-blue-200,
+  .shadow-indigo-100,
+  .shadow-indigo-200,
+  .shadow-slate-200,
+  .shadow-slate-200\/50 {
+    --tw-shadow-color: color-mix(in srgb, var(--brand-primary) 24%, transparent) !important;
+  }
+
+  .scrollbar-thumb-emerald-100\/50::-webkit-scrollbar-thumb,
+  .scrollbar-thumb-emerald-100\/50 {
+    background-color: color-mix(in srgb, var(--brand-primary) 18%, white) !important;
+  }
+
+  .focus\:border-violet-300:focus,
+  .focus\:border-indigo-500:focus,
+  .focus\:border-emerald-500:focus {
+    border-color: var(--brand-primary) !important;
+  }
+
+  .focus\:ring-violet-400\/50:focus,
+  .focus\:ring-indigo-400:focus,
+  .focus\:ring-indigo-500:focus,
+  .focus\:ring-emerald-500\/20:focus {
+    --tw-ring-color: color-mix(in srgb, var(--brand-primary) 34%, white) !important;
+  }
+
+  .dashboard-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 2.5rem;
+    border: 1px solid var(--brand-border-muted);
+    background-color: var(--card);
+    color: var(--foreground);
+    box-shadow: var(--brand-shadow-medium);
+    backdrop-filter: blur(18px);
+  }
+
+  .dashboard-muted-surface {
+    background-color: color-mix(in srgb, var(--brand-secondary) 4%, white);
+    border: 1px solid color-mix(in srgb, var(--brand-secondary) 10%, white);
+  }
+
+  .dashboard-accent-surface {
+    background-color: color-mix(in srgb, var(--brand-primary) 10%, white);
+    border: 1px solid color-mix(in srgb, var(--brand-secondary) 12%, white);
+  }
+
+}
+
+html, body {
+  caret-color: transparent !important;
+}
+
+input:focus,
+textarea:focus {
+  caret-color: auto !important;
+}
+
+::selection {
+  background-color: color-mix(in srgb, var(--brand-primary) 28%, white);
+}

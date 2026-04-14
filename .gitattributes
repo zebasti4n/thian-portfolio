@@ -1,0 +1,29 @@
+# ============================================
+# PROTECCIÓN DE ARCHIVOS SENSIBLES (PROD & STAGING)
+# ============================================
+
+# Evitar que se sobrescriban durante merges
+.env.production merge=ours
+.env.staging merge=ours
+
+Dockerfile merge=ours
+scripts/cf-build.sh merge=ours
+
+.github/workflows/aws.yml merge=ours
+
+# ============================================
+# IGNORAR ARCHIVOS .env EN EXPORTS
+# ============================================
+.env* export-ignore
+
+# También evita que accidentalmente se haga merge de otros envs
+.env.local merge=ours
+.env.development merge=ours
+.env.test merge=ours
+.env.production merge=ours
+next.config.mjs   merge=ours
+Dockerfile        merge=ours
+aws.yml           merge=ours
+wrangler.toml     merge=ours
+cf-build.sh       merge=ours
+patch-worker.mjs  merge=ours

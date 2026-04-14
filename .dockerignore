@@ -1,0 +1,17 @@
+node_modules
+.next
+.open-next
+.git
+.gitignore
+.vscode
+npm-debug.log*
+Dockerfile*
+docker-compose*
+coverage
+*.md
+*.log
+.env.local
+.env.development
+.env.test
+wrangler.toml
+open-next.config.ts

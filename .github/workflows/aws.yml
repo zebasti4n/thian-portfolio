@@ -1,0 +1,74 @@
+name: Deploy Backend to AWS
+
+on:
+  push:
+    branches:
+      - main
+      - staging
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      # ==============================
+      # 📥 Checkout
+      # ==============================
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      # ==============================
+      # 🧪 DEPLOY STAGING
+      # ==============================
+      - name: Deploy STAGING
+        if: github.ref_name == 'staging'
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host: ${{ secrets.AWS_HOST_STAGING }}
+          username: ${{ secrets.AWS_USER_STAGING }}
+          key: ${{ secrets.AWS_SSH_KEY }}
+          port: 22
+          command_timeout: 30m
+          script: |
+            set -e
+            echo "🚀 Deploying STAGING"
+
+            cd /home/ubuntu/apps/ScaleHackerLab-staging
+            git fetch origin
+            git reset --hard origin/staging
+
+            cd /home/ubuntu/
+            docker-compose build backend-staging
+            docker-compose up -d --no-deps  backend-staging
+
+            docker logs --tail=100 scalehackerlab_backend_staging
+            echo "✅ STAGING deploy completado"
+
+      # ==============================
+      # 🔥 DEPLOY PRODUCCIÓN
+      # ==============================
+      - name: Deploy PRODUCTION
+        if: github.ref_name == 'main'
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host: ${{ secrets.AWS_HOST_PROD }}
+          username: ${{ secrets.AWS_USER_PROD }}
+          key: ${{ secrets.AWS_SSH_KEY_PROD }}
+          port: 22
+          command_timeout: 30m
+          script: |
+            set -e
+            echo "🚀 Deploying PRODUCTION"
+
+            cd /home/ubuntu/apps/ScaleHackerLab
+            git fetch origin
+            git reset --hard origin/main
+
+            cd /home/ubuntu/infra/scalehackerlab-prod
+            
+            docker compose down backend || true
+            docker compose build backend
+            docker compose up -d backend
+            
+            docker logs --tail=100 scalehackerlab_backend_prod
+            echo "✅ PRODUCTION deploy completado"

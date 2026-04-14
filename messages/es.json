@@ -1,0 +1,1938 @@
+{
+    "auth": {
+        "login": {
+            "title": "Iniciar sesión",
+            "email": "Correo electrónico",
+            "emailPlaceholder": "Ingresa tu correo",
+            "password": "Contraseña",
+            "passwordPlaceholder": "••••••••",
+            "forgotPassword": "¿Olvidaste tu contraseña?",
+            "submit": "Iniciar sesión",
+            "submitting": "Ingresando...",
+            "errors": {
+                "loginFailed": "Login falló",
+                "sessionValidation": "No se pudo validar la sesión",
+                "connectionError": "Error de conexión con el servidor"
+            }
+        },
+        "forgotPassword": {
+            "title": "Recuperar contraseña",
+            "emailLabel": "Correo electrónico",
+            "emailPlaceholder": "tucorreo@empresa.com",
+            "submit": "Enviar enlace",
+            "submitting": "Enviando…",
+            "successMessage": "Te enviamos un enlace a:",
+            "checkInbox": "Revisa tu bandeja de entrada y sigue las instrucciones.",
+            "errors": {
+                "sendFailed": "No se pudo enviar el correo."
+            }
+        },
+        "changePassword": {
+            "title": "Cambiar contraseña",
+            "currentPassword": "Contraseña actual",
+            "currentPasswordPlaceholder": "Ingresa tu contraseña actual",
+            "newPassword": "Nueva contraseña",
+            "newPasswordPlaceholder": "Ingresa la nueva contraseña",
+            "confirmPassword": "Confirmar nueva contraseña",
+            "confirmPasswordPlaceholder": "Repite la nueva contraseña",
+            "submit": "Cambiar contraseña",
+            "submitting": "Actualizando...",
+            "success": "Contraseña cambiada correctamente ✅",
+            "errors": {
+                "passwordMismatch": "Las contraseñas nuevas no coinciden.",
+                "changeFailed": "Error al cambiar la contraseña."
+            }
+        },
+        "resetPassword": {
+            "title": "Restablecer contraseña",
+            "newPassword": "Nueva contraseña",
+            "confirmPassword": "Confirmar contraseña",
+            "submit": "Actualizar contraseña",
+            "submitting": "Guardando…",
+            "validating": "Validando enlace…",
+            "success": "¡Listo! Tu contraseña fue actualizada.",
+            "errors": {
+                "invalidLink": "Enlace inválido o expirado.",
+                "minLength": "La contraseña debe tener mínimo 8 caracteres.",
+                "passwordMismatch": "Las contraseñas no coinciden."
+            }
+        },
+        "logout": "Cerrar sesión",
+        "sessionExpired": "Sesión expirada. Inicia sesión nuevamente."
+    },
+    "dashboard": {
+        "title": "Panel",
+        "navigation": {
+            "home": "INICIO",
+            "module_admin": "ADMINISTRACIÓN",
+            "module_support": "SOPORTE",
+            "module_analytics": "ANALÍTICA",
+            "module_kpis": "KPIS",
+            "module_sales": "SALES CENTER",
+            "module_ai": "ASISTENTE IA",
+            "user_mgmt": "USUARIOS",
+            "client_mgmt": "CLIENTES",
+            "role_mgmt": "ROLES",
+            "configuration_mgmt": "CONFIGURACIÓN",
+            "catalog_mgmt": "COMPONENTES",
+            "support_mgmt": "SOPORTE",
+            "agents": "AGENTES",
+            "catalog_info_general": "INFO GENERAL",
+            "catalog_info_comercial": "INFO COMERCIAL",
+            "catalog_info_contractual": "INFO CONTRACTUAL",
+            "catalog_components": "COMPONENTES DE SERVICIO",
+            "catalog_docs": "DOCUMENTACIÓN",
+            "general": "Dashboard",
+            "support": "SOPORTE",
+            "admin": "Consola Admin",
+            "categories": "Administrar Categorías",
+            "clients": "Clientes",
+            "list_clients": "Lista de Clientes",
+            "catalog": "Catálogo Maestro",
+            "services_contracted": "SERVICIOS CONTRATADOS",
+            "chatbot": "Asistente IA",
+            "kpis": "Métricas y KPIs",
+            "kpi_dashboard": "Tablero de Metas",
+            "kpi_config": "KPIS",
+            "kpi_catalog": "CATÁLOGO KPIs",
+            "kpi_management": "KPIs",
+            "analytics": "Analítica",
+            "role_components": "Roles y Componentes",
+            "admin_overview": "Vista General",
+            "agenda": "AGENDA",
+            "agenda_admin": "AGENDA",
+            "documentation": "DOCUMENTOS",
+            "documentation_admin": "DOCUMENTOS",
+            "chatbot_knowledge_admin": "AGENTE"
+        },
+        "descriptions": {
+            "home": "Panel de control principal",
+            "module_admin": "Módulo de administración global",
+            "module_support": "Módulo de soporte y atención",
+            "module_analytics": "Módulo de analítica y métricas",
+            "module_kpis": "Módulo de métricas y KPIs",
+            "module_ai": "Módulo de inteligencia artificial",
+            "user_mgmt": "Gestión de usuarios del sistema",
+            "client_mgmt": "Gestión de la cartera de clientes",
+            "role_mgmt": "Gestión de roles y permisos",
+            "configuration_mgmt": "Configuración global de marca y apariencia",
+            "catalog_mgmt": "Configuración del catálogo maestro",
+            "support_mgmt": "Configuración de soporte y categorías",
+            "agents": "Gestión de agentes de soporte",
+            "catalog_info_general": "Paso 1: Información General",
+            "catalog_info_comercial": "Paso 2: Información Comercial",
+            "catalog_info_contractual": "Paso 3: Información Contractual",
+            "catalog_components": "Gestión unificada de componentes de servicio",
+            "catalog_docs": "Paso 5: Documentación",
+            "general": "Vista general del sistema",
+            "support": "Tickets y atención al cliente",
+            "admin": "Gestión del sistema",
+            "categories": "Agentes por categoría",
+            "clients": "Alta y gestión de clientes",
+            "list_clients": "Ver listado completo",
+            "catalog": "Configuración de opciones",
+            "services_contracted": "Mis servicios y componentes contratados",
+            "chatbot": "Chatbot inteligente",
+            "kpis": "Seguimiento de desempeño",
+            "kpi_dashboard": "Resultados vs Metas",
+            "kpi_config": "Configurar KPIs por cliente y trimestre",
+            "kpi_catalog": "Catálogo de definiciones de KPIs",
+            "kpi_management": "Configurar indicadores",
+            "analytics": "Métricas de rendimiento",
+            "role_components": "Gestionar la matriz de roles y componentes",
+            "admin_overview": "Vista general de la consola administrativa",
+            "agenda": "Agenda de reuniones",
+            "agenda_admin": "Configurar tu disponibilidad",
+            "documentation_admin": "Administracion documental",
+            "chatbot_knowledge_admin": "Configurar la base de conocimiento del chatbot"
+        },
+        "header": {
+            "home": "Panel",
+            "module_ai": "Asistente IA",
+            "module_admin": "Administración",
+            "module_analytics": "Analítica",
+            "agenda": "Agenda",
+            "documentation": "Documentos",
+            "module_kpis": "KPIs",
+            "module_sales": "Centro de Ventas",
+            "module_support": "Centro de Soporte",
+            "support": "Centro de Soporte",
+            "admin": "Consola Administrativa",
+            "categories": "Administrar Categorías",
+            "clients": "Gestión de Clientes",
+            "client_mgmt": "Gestión de Clientes",
+            "user_mgmt": "Usuarios",
+            "role_mgmt": "Roles",
+            "documentation_admin": "Documentación",
+            "configuration_mgmt": "Configuración",
+            "chatbot_knowledge_admin": "Base de Conocimiento",
+            "agenda_admin": "Configuración de Agenda",
+            "kpi_config": "Configuración KPI",
+            "catalog_mgmt": "Catálogo Maestro",
+            "catalog_info_general": "Info General",
+            "catalog_info_comercial": "Info Comercial",
+            "catalog_info_contractual": "Info Contractual",
+            "catalog_components": "Componentes de Servicio",
+            "catalog_docs": "Documentación",
+            "catalog": "Catálogo Maestro",
+            "chatbot": "Asistente IA",
+            "services_contracted": "Servicios Contratados",
+            "agenda_booking": "Agendar Reunión",
+            "profile": "Configuración de Perfil",
+            "change_password": "Cambiar contraseña",
+            "settings": "Configuración KPI Interna",
+            "system_messages": "Mensajes del Sistema",
+            "general": "Panel General",
+            "kpis": "Métricas de Desempeño (KPIs)"
+        },
+        "home": {
+            "welcome": "Bienvenido a Growth Hub",
+            "subtitle": "Centro de gestión empresarial y crecimiento digital.",
+            "support_title": "Centro de Soporte",
+            "support_desc": "Gestiona tus tickets, solicita ayuda y revisa el estado de tus requerimientos técnicos.",
+            "clients_title": "Gestión de Clientes",
+            "clients_desc": "Administra la cartera de clientes, visualiza perfiles detallados y organiza los equipos de trabajo.",
+            "admin_title": "Consola Admin",
+            "admin_desc": "Configuración global del sistema, gestión de roles y auditoría de actividades.",
+            "go_to": "Ir ahora",
+            "banner_title": "Impulsa tu presencia digital",
+            "banner_desc": "Estamos aquí para ayudarte a escalar tu negocio con tecnología y diseño de vanguardia. Si tienes alguna duda sobre el uso de la plataforma, contacta con tu director de cuenta.",
+            "banner_button": "Visitar Growth Hub",
+            "active_tickets": "Tickets Activos",
+            "budget_title": "Presupuesto",
+            "total": "Total",
+            "remaining": "Saldo Disponible",
+            "investment_available": "Inversión Disponible",
+            "upcoming_events": "Próximos Eventos AgenteAI",
+            "kpis_visualization": "Visualización de KPIs",
+            "no_events": "No hay eventos programados.",
+            "view_all": "Ver todos",
+            "investment_title": "Presupuesto de Pauta",
+            "investment_plan": "Inversión Total",
+            "dev_modules_title": "Nuevos módulos en desarrollo",
+            "coming_soon": "Próximamente",
+            "chatbot_desc": "Asistente inteligente desarrollado para resolver tus dudas y preguntas frecuentes sobre nuestros servicios de forma inmediata.",
+            "kpis_desc": "Dashboard de resultados integrando Google Ads, Meta y GA4 para seguimiento de metas estratégicas.",
+            "analytics_desc": "Paneles interactivos para explorar el comportamiento de tus usuarios y conversiones por canal detallado.",
+            "scaling_tech": "Escalando con Tecnología",
+            "live_monitor": "En vivo",
+            "key_info": "Información clave",
+            "conversions": "Conversiones",
+            "performance": "Rendimiento",
+            "news": "Novedades",
+            "modules_on_way": "Nuevos módulos en camino",
+            "global_ads_budget": "Presupuesto Ads",
+            "view_global": "Vista general",
+            "select_company": "Seleccionar Empresa",
+            "change_company": "Cambiar Empresa",
+            "click_to_change": "Click para cambiar",
+            "click_for_list": "Click para lista",
+            "select_company_to_manage": "Seleccionar la empresa a administrar",
+            "select_company_desc": "Elige una empresa para gestionar su presupuesto, brief y resultados.",
+            "managing_company_desc": "Estás gestionando el presupuesto y resultados de esta empresa.",
+            "select_another_company": "¿Deseas gestionar otra empresa?",
+            "view_chart": "Ver Gráfico",
+            "view_channels": "Ver Canales",
+            "view_companies": "Ver Empresas",
+            "segregation": "Segregación",
+            "segregation_of": "Segregación de",
+            "segregation_global": "Global",
+            "no_segregation": "No hay segregación definida",
+            "clear_filter": "Limpiar filtro",
+            "select_company_title": "Seleccionar Empresa",
+            "inspect_budget": "Inspeccionar presupuesto específico",
+            "search_company": "Buscar empresa...",
+            "balance": "Saldo",
+            "no_companies_found": "No se encontraron empresas",
+            "companies_budget": "Presupuesto por Empresa",
+            "assigned": "Asignado",
+            "spent_label": "Consumido",
+            "expand_breakdown": "Ver segregación",
+            "collapse_breakdown": "Ocultar",
+            "no_budget_assigned": "Sin presupuesto",
+            "active_company": "Empresa Activa",
+            "active_company_hint": "Resumen de todas las empresas",
+            "available_global": "Disponible / Global",
+            "sales_title": "Sales Center",
+            "sales_desc": "Gestión completa del ciclo de ventas, oportunidades y cierre de negocios."
+        },
+        "brief": {
+            "title": "Brief de Marca",
+            "subtitle": "Completa la información de tu marca para comenzar",
+            "notification_admin": "Esta empresa aún no ha completado su Brief de Marca. Haz clic aquí para completarlo.",
+            "ltv_estimated": "LTV Estimado",
+            "ltv_config": "Configuración LTV",
+            "years": "años",
+            "viewing": "Visualizando información guardada",
+            "notification": "¡Aún no has completado tu Brief de Marca! Haz clic aquí para comenzar.",
+            "mandatory_info": "Información Obligatoria",
+            "desirable_info": "Información Deseable",
+            "required_fields": "* Campos obligatorios",
+            "fields": {
+                "company_description": "Descripción de empresa",
+                "company_description_sub": "Resume la empresa al inicio del brief en un máximo de 500 palabras",
+                "portfolio": "Portafolio general de productos y/o servicios de la marca",
+                "portfolio_sub": "Descripción general y personalidad de la marca",
+                "average_ticket": "Ticket Promedio",
+                "average_ticket_sub": "Promedio dividiendo las 100 últimas facturas",
+                "currency": "Tipo de moneda",
+                "purchase_recurrence": "Recurrencia",
+                "purchase_recurrence_sub": "Cuántas compras por año (aprox.)",
+                "customer_duration": "Duración cliente (años)",
+                "customer_duration_sub": "Tiempo promedio de permanencia en años",
+                "gmail_account": "Correo Gmail para servicios de Google",
+                "gmail_account_sub": "Para todos los servicios de Google requerimos un correo gmail que podamos compartir",
+                "price_analysis": "Análisis de precios respecto a la competencia",
+                "price_analysis_sub": "Si lo tiene, puede compartirlo aquí",
+                "commercial_process": "¿Mi compañía cuenta con un proceso comercial estructurado?",
+                "commercial_process_sub": "Incluya una descripción y el nombre del CRM implementado",
+                "communication_tone": "¿Cómo les hablo a mis clientes actuales?",
+                "communication_tone_sub": "Tono de comunicación",
+                "web_strategy": "Estrategia del portal web",
+                "web_strategy_sub": "Mi página web busca principalmente (selección múltiple / orden)",
+                "social_networks": "¿Qué redes sociales maneja?",
+                "social_networks_sub": "Selección múltiple",
+                "has_database": "¿Cuenta con bases de datos de clientes?",
+                "has_database_sub": "Sí/No y cuántos leads",
+                "has_database_count": "¿Cuántos leads o contactos tiene la base de datos?",
+                "competitors": "Nombre de competidores principales",
+                "competitors_sub": "Hasta 4 competidores",
+                "coverage": "¿Qué cobertura tiene la marca?",
+                "coverage_place": "Lugar de cobertura",
+                "has_database_count_placeholder": "Ej: 5000"
+            },
+            "validation": {
+                "gmail_error": "Debe ser @gmail.com",
+                "company_description_words": "{count}/{limit} palabras"
+            },
+            "actions": {
+                "cancel": "Cancelar",
+                "submit": "Enviar Brief",
+                "submitting": "Enviando...",
+                "success": "¡Brief guardado correctamente!",
+                "error": "Error al guardar el brief",
+                "complete": "Completar Brief",
+                "view": "Mi Brief"
+            },
+            "options": {
+                "webStrategy": {
+                    "vender": "Vender",
+                    "informar": "Informar",
+                    "google": "Posicionarse en Google",
+                    "diseno": "Mostrar la marca (diseño)",
+                    "otro": "Otro"
+                },
+                "database": {
+                    "si": "Sí",
+                    "no": "No"
+                },
+                "coverage": {
+                    "local": "Local",
+                    "nacional": "Nacional",
+                    "mundial": "Mundial"
+                }
+            }
+        },
+        "sales": {
+            "title": "Registro de Ventas",
+            "subtitle": "Reporta tus resultados de {month}",
+            "leadsLabel": "Leads efectivos ({month})",
+            "leadsPlaceholder": "Ej: 45",
+            "leadsHelp": "Leads efectivos son aquellos con los que se logró contacto efectivo y cumplen con los criterios de calificación comercial básicos.",
+            "salesLabel": "Número de cierres ({month})",
+            "salesPlaceholder": "Ej: 12",
+            "salesHelp": "Ventas o negocios cerrados de los leads efectivos de canales digitales, no importa que sean de otros meses diferentes.",
+            "saveButton": "Guardar Reporte",
+            "savingButton": "Guardando...",
+            "selectMonth": "Periodo a reportar",
+            "fields": {
+                "year": "Año"
+            },
+            "messages": {
+                "success": "Reporte de ventas guardado correctamente",
+                "error": "Error al guardar el reporte"
+            }
+        },
+        "agenda": {
+            "title": "Próxima Reunión",
+            "event": "Evento",
+            "viewAgenda": "Ver Agenda",
+            "noMeetings": "No tienes reuniones programadas",
+            "bookMeeting": "Agendar Reunión",
+            "months": {
+                "0": "ENE",
+                "1": "FEB",
+                "2": "MAR",
+                "3": "ABR",
+                "4": "MAY",
+                "5": "JUN",
+                "6": "JUL",
+                "7": "AGO",
+                "8": "SEP",
+                "9": "OCT",
+                "10": "NOV",
+                "11": "DIC"
+            }
+        },
+        "user": {
+            "name": "Usuario",
+            "changePassword": "Cambiar contraseña",
+            "logout": "Cerrar sesión"
+        },
+        "profile": {
+            "title": "Configuración de Perfil",
+            "subtitle": "Gestiona tu información personal, foto de perfil y detalles de cuenta.",
+            "loading": "Cargando perfil...",
+            "notFound": "No se encontró el perfil",
+            "loadError": "No se pudo cargar el perfil",
+            "personalInfo": {
+                "title": "Información Personal",
+                "description": "Actualiza tu foto y datos personales",
+                "fullName": "Nombre Completo",
+                "phone": "Teléfono",
+                "language": "Idioma de la Plataforma",
+                "languageHelp": "Determina el idioma predeterminado al iniciar sesión.",
+                "languageOptions": {
+                    "select": "Selecciona el idioma",
+                    "es": "Español (Predeterminado)",
+                    "en": "English (Inglés)"
+                },
+                "uploadPhoto": "Subir Foto",
+                "save": "Guardar Cambios",
+                "saving": "Guardando...",
+                "imageReady": "Imagen lista. Haz clic en \"Guardar Cambios\" para confirmar.",
+                "uploadError": "Error al subir la imagen. Verifica tu conexión.",
+                "updateSuccess": "Perfil actualizado correctamente",
+                "updateError": "No se pudo guardar los cambios",
+                "languageUpdated": "Idioma actualizado. Recargando..."
+            },
+            "accountInfo": {
+                "title": "Información de Cuenta",
+                "description": "Datos administrativos no editables",
+                "email": "Correo Electrónico",
+                "emailHelp": "Contacta al administrador para cambiar tu correo.",
+                "company": "Empresa / Agencia",
+                "client": "Cliente",
+                "rolesTitle": "Roles Asignados",
+                "noRoles": "Sin roles asignados"
+            }
+        },
+        "roles": {
+            "administrator": "Administrador",
+            "agent": "Agente",
+            "client": "Cliente"
+        },
+        "notifications": {
+            "inProgress": "Módulo de notificaciones: Implementación en curso"
+        },
+        "loading": "Cargando sesión...",
+        "under_construction": {
+            "title": "Módulo en Implementación",
+            "description": "Estamos trabajando arduamente para traerte esta nueva funcionalidad. Muy pronto podrás potenciar tu negocio con herramientas de última generación.",
+            "launch_soon": "Lanzamiento Próximamente"
+        }
+    },
+    "support": {
+        "title": "Solicitudes de Servicio",
+        "description": "Gestiona, prioriza y da seguimiento a cada ticket en un solo lugar",
+        "newTicket": "Nueva Solicitud",
+        "breadcrumb": {
+            "dashboard": "Panel",
+            "support": "Soporte"
+        },
+        "shortcuts": {
+            "title": "Atajos rápidos",
+            "clear": "Limpiar atajo"
+        },
+        "kpis": {
+            "activeTickets": "TICKETS ACTIVOS",
+            "inProgress": "EN PROGRESO",
+            "breached": "VENCIDOS",
+            "actionRequired": "REQUIEREN ACCIÓN"
+        },
+        "filters": {
+            "search": "Buscar tickets...",
+            "condition": "Filtrar Condición",
+            "status": "Filtrar Estado",
+            "company": "Filtrar Compañía",
+            "agent": "Filtrar Agente",
+            "allCompanies": "— Todas las compañías —",
+            "allAgents": "— Todos los agentes —",
+            "clearFilters": "Limpiar filtros",
+            "active": "ACTIVO",
+            "inactive": "INACTIVO",
+            "removeCondition": "Quitar condición",
+            "removeStatus": "Quitar estado",
+            "noStatesAvailable": "No hay estados disponibles"
+        },
+        "activeFilters": {
+            "label": "Filtros activos:",
+            "shortcut": "Atajo",
+            "condition": "Condición",
+            "status": "Estado",
+            "company": "Compañía",
+            "agent": "Agente",
+            "search": "Búsqueda"
+        },
+        "table": {
+            "ticket": "Ticket",
+            "status": "ESTADO",
+            "category": "Categoría",
+            "subcategory": "Caso de Soporte",
+            "company": "Compañía",
+            "assignedTo": "Asignado a",
+            "createdAt": "FECHA CREACIÓN",
+            "resolutionDate": "FECHA RESOLUCIÓN",
+            "noTickets": "No se encontraron tickets",
+            "noResults": "No hay resultados para mostrar",
+            "daysRemaining": "{days} días restantes",
+            "twoDaysRemaining": "2 días restantes",
+            "oneDayRemaining": "1 día para resolver",
+            "lastDay": "Último día para resolver",
+            "daysOverdue": "{days} días vencido",
+            "overdueBadge": "VENCIDO",
+            "statusValues": {
+                "ABIERTO": "ABIERTO",
+                "EN PROGRESO": "EN PROGRESO",
+                "ESPERA AGENTE": "ESPERA AGENTE",
+                "ESPERA CLIENTE": "ESPERA CLIENTE",
+                "SOLUCIONADO": "SOLUCIONADO",
+                "APROBADO CLIENTE": "APROBADO CLIENTE",
+                "CERRADO": "CERRADO"
+            }
+        },
+        "messages": {
+            "sessionExpired": "Sesión expirada. Inicia sesión nuevamente.",
+            "loadingError": "Error cargando datos.",
+            "clickToFilter": "Click para filtrar",
+            "active": "ACTIVO",
+            "cardTooltip": "Click para filtrar. Atajos: 1-4, Esc para limpiar.",
+            "searchLabel": "Búsqueda"
+        },
+        "modal": {
+            "title": "Crear nueva solicitud de servicio"
+        }
+    },
+    "ticketModal": {
+        "title": "Crear Nueva Solicitud",
+        "subtitle": "Completa los campos para crear una nueva solicitud",
+        "fields": {
+            "title": "Tema del ticket",
+            "titlePlaceholder": "Ejemplo: Auditoría SEO para sitio web",
+            "category": "Componente",
+            "categoryPlaceholder": "Selecciona un componente",
+            "subcategory": "Caso de Soporte",
+            "subcategoryPlaceholder": "Selecciona un caso de soporte",
+            "priority": "Prioridad",
+            "priorityPlaceholder": "Selecciona una prioridad",
+            "viewDescription": "Ver descripción",
+            "description": "Descripción",
+            "descriptionPlaceholder": "Describe los detalles del servicio o requerimiento...",
+            "attachments": "Adjuntar archivos (opcional)",
+            "selectFiles": "Selecciona archivos",
+            "fileTypes": "PDF, imágenes, Word, Excel",
+            "filesCount": "Archivos ({count})",
+            "assignedAgent": "Agente asignado",
+            "suggestedDate": "Fecha sugerida",
+            "assignAgent": "Asignar Agente",
+            "selectAgent": "Selecciona un agente",
+            "resolutionDate": "Fecha de Resolución",
+            "company": "Compañía / Cliente"
+        },
+        "buttons": {
+            "cancel": "Cancelar",
+            "create": "Crear Ticket"
+        },
+        "validation": {
+            "titleRequired": "El título es obligatorio",
+            "descriptionRequired": "La descripción es obligatoria",
+            "categoryRequired": "El componente es obligatorio",
+            "subcategoryRequired": "El caso de soporte es obligatorio",
+            "priorityRequired": "La prioridad es obligatoria",
+            "adminFieldsRequired": "Los campos de agente y fecha de resolución son obligatorios para administradores"
+        },
+        "messages": {
+            "success": "Ticket creado correctamente",
+            "error": "No se pudo crear el ticket",
+            "loadCategoriesError": "No se pudieron cargar los componentes",
+            "loadAgentsError": "No se pudieron cargar los agentes",
+            "loadSubcategoriesError": "No se pudieron cargar los casos de soporte",
+            "loadPrioritiesError": "No se pudieron cargar las prioridades",
+            "loadCompaniesError": "No se pudieron cargar las empresas"
+        },
+        "priorityModal": {
+            "title": "Descripción de Prioridades",
+            "low": {
+                "label": "Baja:",
+                "text": "Se trata de un requerimiento ordinario y de baja urgencia. No es crucial para el funcionamiento de la web o del servicio. Los tickets de esta prioridad siempre serán atendidos en un tiempo de espera prudente teniendo en cuenta el flujo de trabajo."
+            },
+            "medium": {
+                "label": "Media:",
+                "text": "El ticket con este nivel de prioridad tiene una urgencia superior a la baja, pero sigue siendo intrascendente frente al funcionamiento crítico de la web. Además, se caracteriza por tener un tiempo moderado para ser resuelto."
+            },
+            "high": {
+                "label": "Alta:",
+                "text": "Se entiende por prioridad alta un requerimiento que es muy importante o vital para el funcionamiento del portal, o desarrollo de tecnología que haga referencia. Además, entrarán en este nivel aquellos tickets con un muy corto tiempo para ser resueltos."
+            },
+            "critical": {
+                "label": "Crítica:",
+                "text": "La prioridad crítica será exclusivamente aquella que determine una necesidad inmediata de atención en un servicio que presenta un error o un funcionamiento inadecuado que vulnere el ejercicio del negocio propio del cliente. Es decir, solo es crítico aquello que signifique un cierre total o parcial del portal web o un error mayúsculo que dificulte el trabajo normal."
+            },
+            "footer": "Tanto en prioridad Alta como Crítica el cliente debe comprometerse a estar disponible de manera fácil, inmediata y constante para atender el requerimiento, de lo contrario será necesario disminuir la prioridad.",
+            "close": "Cerrar"
+        },
+        "categories": {
+            "developer": "DEVELOPER",
+            "newRequirements": "Nuevos requerimientos",
+            "errors": "Errores"
+        }
+    },
+    "userModal": {
+        "title": "Crear Nuevo Usuario",
+        "subtitle": "Agregar una nueva cuenta de usuario al sistema",
+        "fields": {
+            "fullName": "Nombre Completo",
+            "fullNamePlaceholder": "ej., Juan Pérez",
+            "email": "Correo Electrónico",
+            "emailPlaceholder": "ej., juan.perez@empresa.com",
+            "password": "Contraseña",
+            "passwordPlaceholder": "Mínimo 8 caracteres",
+            "passwordHint": "La contraseña debe tener al menos 8 caracteres",
+            "role": "Rol de Usuario",
+            "company": "Compañía",
+            "companyPlaceholder": "ej., TechCorp (opcional)",
+            "companyHint": "Dejar vacío para usar tu compañía"
+        },
+        "roles": {
+            "adminRoles": "Roles de Administrador",
+            "superAdmin": "Super Administrador",
+            "agencyAdmin": "Administrador de Agencia",
+            "companyAdmin": "Administrador de Compañía",
+            "managerRoles": "Roles de Gerente",
+            "salesManager": "Gerente de Ventas",
+            "supportManager": "Gerente de Soporte",
+            "marketingManager": "Gerente de Marketing",
+            "managerLegacy": "Gerente (Legacy)",
+            "staffRoles": "Roles de Personal",
+            "salesRep": "Representante de Ventas",
+            "supportAgent": "Agente de Soporte",
+            "otherRoles": "Otros Roles",
+            "customer": "Cliente",
+            "viewer": "Visualizador",
+            "userLegacy": "Usuario (Legacy)"
+        },
+        "permissions": {
+            "title": "Permisos de Rol",
+            "admin": "Los roles de administrador pueden gestionar usuarios y configuraciones",
+            "manager": "Los roles de gerente pueden supervisar su departamento",
+            "staff": "Los roles de personal pueden manejar sus tareas asignadas",
+            "viewerCustomer": "Visualizador/Cliente tienen acceso de solo lectura"
+        },
+        "buttons": {
+            "cancel": "Cancelar",
+            "create": "Crear Usuario"
+        },
+        "validation": {
+            "nameRequired": "El nombre es obligatorio",
+            "nameTooLong": "El nombre es demasiado largo",
+            "invalidEmail": "Correo electrónico inválido",
+            "passwordMinLength": "La contraseña debe tener al menos 8 caracteres"
+        },
+        "messages": {
+            "success": "¡Usuario creado exitosamente!",
+            "error": "Error al crear el usuario"
+        }
+    },
+    "ticketEditModal": {
+        "fields": {
+            "title": "Título",
+            "category": "Componente",
+            "selectCategory": "Seleccionar componente",
+            "subcategory": "Caso de Soporte",
+            "selectSubcategory": "Seleccionar caso de soporte",
+            "priority": "Prioridad",
+            "selectPriority": "Seleccionar prioridad",
+            "slaDate": "Fecha de resolución (SLA)",
+            "assignAgent": "Asignar manualmente a un agente",
+            "selectAgent": "Seleccionar agente",
+            "description": "Descripción",
+            "attachments": "Adjuntar archivos (opcional)",
+            "clickToAttach": "Haz clic para adjuntar archivos",
+            "fileTypes": "PDF, imágenes, Word, Excel (puedes subir varios)",
+            "attachedFiles": "Archivos adjuntos ({count})",
+            "remove": "Quitar"
+        },
+        "buttons": {
+            "cancel": "Cancelar",
+            "save": "Guardar Cambios"
+        },
+        "messages": {
+            "success": "Ticket actualizado correctamente",
+            "error": "No se pudo actualizar el ticket",
+            "loadCategoriesError": "Error cargando componentes",
+            "loadSubcategoriesError": "Error cargando subcategorías",
+            "loadPrioritiesError": "Error cargando prioridades",
+            "loadAgentsError": "Error cargando agentes",
+            "loadUserError": "Error cargando usuario"
+        }
+    },
+    "dealModal": {
+        "subtitle": "Complete los detalles a continuación",
+        "fields": {
+            "dealTitle": "Título del Negocio",
+            "companyName": "Nombre de la Empresa",
+            "contactName": "Nombre del Contacto",
+            "contactEmail": "Email del Contacto",
+            "dealValue": "Valor del Negocio ($)",
+            "stage": "Etapa",
+            "probability": "Probabilidad (%)",
+            "expectedCloseDate": "Fecha Esperada de Cierre",
+            "description": "Descripción"
+        },
+        "placeholders": {
+            "dealTitle": "ej., Solución CRM Empresarial",
+            "companyName": "ej., TechCorp Solutions",
+            "contactName": "ej., Juan Pérez",
+            "contactEmail": "ej., juan@techcorp.com",
+            "description": "Descripción y notas del negocio..."
+        },
+        "stages": {
+            "lead": "Prospecto",
+            "qualified": "Calificado",
+            "proposal": "Propuesta",
+            "negotiation": "Negociación",
+            "won": "Ganado",
+            "lost": "Perdido"
+        },
+        "buttons": {
+            "cancel": "Cancelar",
+            "create": "Crear Negocio",
+            "update": "Actualizar Negocio"
+        },
+        "messages": {
+            "createSuccess": "¡Negocio creado exitosamente!",
+            "updateSuccess": "¡Negocio actualizado exitosamente!",
+            "createError": "Error al crear el negocio",
+            "updateError": "Error al actualizar el negocio"
+        },
+        "validation": {
+            "titleRequired": "El título es requerido",
+            "titleTooLong": "El título es muy largo",
+            "companyRequired": "El nombre de la empresa es requerido",
+            "companyTooLong": "El nombre de la empresa es muy largo",
+            "invalidEmail": "Email inválido",
+            "valuePositive": "El valor debe ser positivo",
+            "probabilityMin": "La probabilidad debe ser al menos 0",
+            "probabilityMax": "La probabilidad no puede exceder 100"
+        }
+    },
+    "adminPage": {
+        "title": "Panel de Administración",
+        "subtitle": "Gestiona usuarios, configura ajustes y personaliza la plataforma.",
+        "adminAccess": "Acceso Administrativo",
+        "userManagement": {
+            "title": "Gestión de Usuarios",
+            "subtitle": "Crea, edita y administra cuentas de usuario.",
+            "createButton": "Crear usuario",
+            "searchPlaceholder": "Buscar usuarios por nombre o correo..."
+        },
+        "table": {
+            "name": "Nombre",
+            "email": "Correo electrónico",
+            "company": "Compañía",
+            "role": "Rol",
+            "status": "Estado",
+            "actions": "Acciones"
+        },
+        "roles": {
+            "agent": "Agente",
+            "administrator": "Administrador",
+            "client": "Cliente"
+        },
+        "status": {
+            "active": "Activo",
+            "inactive": "Inactivo"
+        },
+        "createModal": {
+            "title": "Crear nuevo usuario",
+            "name": "Nombre",
+            "namePlaceholder": "Ingrese el nombre",
+            "email": "Correo electrónico",
+            "emailPlaceholder": "correo@empresa.com",
+            "role": "Rol",
+            "company": "Compañía",
+            "selectCompany": "Seleccione una compañía",
+            "createNewCompany": "➕ Crear nueva compañía",
+            "newCompanyName": "Nombre nueva compañía",
+            "newCompanyPlaceholder": "Nombre de la nueva compañía",
+            "cancel": "Cancelar",
+            "create": "Crear"
+        },
+        "editModal": {
+            "title": "Editar usuario",
+            "name": "Nombre",
+            "email": "Correo electrónico",
+            "role": "Rol",
+            "company": "Compañía",
+            "selectCompany": "Seleccione una compañía",
+            "status": "Estado",
+            "cancel": "Cancelar",
+            "save": "Guardar",
+            "saving": "Guardando..."
+        },
+        "connections": {
+            "title": "Conexiones",
+            "subtitle": "Gestiona tus integraciones de terceros y cuentas maestras.",
+            "googleTitle": "Integración con Google",
+            "metaTitle": "Integración con Meta",
+            "connected": "Conectado",
+            "notConnected": "No Conectado",
+            "connectButton": "Conectar",
+            "lastUpdated": "Última actualización",
+            "expires": "Expira"
+        },
+        "companies": {
+            "title": "Compañías",
+            "subtitle": "Administra las compañías y sus conexiones de analítica.",
+            "createButton": "Nueva Compañía",
+            "editModal": {
+                "title": "Editar Compañía",
+                "analyticsSection": "Analítica y Conexiones",
+                "ga4Label": "GA4 Property ID",
+                "ga4Placeholder": "ej., 123456789",
+                "gscLabel": "Search Console Domain",
+                "gscPlaceholder": "ej., sc-domain:cliente.com",
+                "adsLabel": "Google Ads ID",
+                "adsPlaceholder": "ej., 123-456-7890",
+                "metaLabel": "Meta Ad Account ID",
+                "metaPlaceholder": "ej., act_1234567890123",
+                "cancel": "Cancelar",
+                "save": "Guardar Cambios",
+                "saving": "Guardando..."
+            }
+        },
+        "messages": {
+            "deleteConfirm": "¿Seguro que deseas eliminar este usuario?",
+            "deleteSuccess": "Usuario eliminado correctamente.",
+            "deleteError": "Error al eliminar usuario.",
+            "loadError": "Error al cargar los datos.",
+            "loadCompaniesError": "Error al obtener compañías",
+            "createSuccess": "Usuario creado exitosamente. Se envió correo con la contraseña.",
+            "createError": "No se pudo crear el usuario.",
+            "createFieldsRequired": "Completa todos los campos obligatorios.",
+            "updateSuccess": "Usuario actualizado correctamente.",
+            "updateError": "No se pudo actualizar el usuario.",
+            "saveError": "Error al guardar cambios."
+        }
+    },
+    "analytics": {
+        "title": "Analítica y Rendimiento",
+        "subtitle": "Monitorea el rendimiento de tu web y marketing.",
+        "selectClient": "Selecciona un cliente...",
+        "selectClientPrompt": "Selecciona un cliente para ver sus analíticas",
+        "noConfigTitle": "Configuración Pendiente",
+        "noConfigMessage": "Tu cuenta aún no tiene las plataformas de analítica configuradas. Contacta a tu gestor de cuenta para activar esta funcionalidad.",
+        "comingSoonDescription": "Estamos trabajando en nuevas funciones para mejorar tu experiencia.",
+        "reputation": {
+            "title": "Gestión de Reputación",
+            "totalReviews": "Total Reseñas",
+            "averageRating": "Calificación Promedio",
+            "latestReviews": "Últimas Reseñas",
+            "noReviews": "Aún no hay reseñas encontradas.",
+            "sources": {
+                "google": "Google Business",
+                "facebook": "Facebook Page"
+            }
+        },
+        "overview": {
+            "cachedAnalysis": "Análisis guardado por IA",
+            "generatedOn": "Generado el",
+            "regenerate": "Regenerar análisis",
+            "highlights": "Puntos clave",
+            "attentionRequired": "Requiere atención",
+            "critical": "CRÍTICO",
+            "strategicRecommendations": "Recomendaciones estratégicas",
+            "executiveSummary": "Resumen ejecutivo",
+            "noDataAvailable": "No hay datos disponibles para el análisis.",
+            "noAlerts": "No hay alertas críticas en este momento.",
+            "analyzing": "Analizando datos...",
+            "processingMetrics": "Procesando métricas..."
+        },
+        "assistant": {
+            "title": "Asistente IA",
+            "status": "Inteligencia Activa",
+            "placeholder": "Pregunta sobre tus métricas...",
+            "analyzing": "Analizando datos...",
+            "welcome": "¡Hola! Soy tu Asistente de IA. Estoy analizando tus métricas. ¿En qué puedo ayudarte hoy?",
+            "error": "Lo siento, hubo un error al procesar tu mensaje. Intenta de nuevo más tarde."
+        },
+        "tabs": {
+            "overview": "Resumen",
+            "web": "Web",
+            "seo": "SEO",
+            "ads": "Pauta Digital",
+            "social": "Facebook/Instagram",
+            "meta_ads": "Meta Ads",
+            "google_ads": "Google Ads",
+            "tiktok_ads": "TikTok Ads",
+            "linkedin_ads": "LinkedIn Ads",
+            "reputation": "Reputación",
+            "linkedin": "LinkedIn",
+            "tiktok": "TikTok",
+            "youtube": "YouTube",
+            "ecommerce": "E-commerce"
+        },
+        "dateRange": {
+            "label": "Rango de Fechas",
+            "last30Days": "Últimos 30 días",
+            "last7Days": "Últimos 7 días",
+            "lastMonth": "Mes Anterior",
+            "last90Days": "Últimos 90 días",
+            "thisMonth": "Este mes"
+        },
+        "emptyState": {
+            "title": "Aún no hay datos conectados",
+            "description": "Por favor contacta a tu gerente de cuenta para conectar tus fuentes de datos."
+        },
+        "web": {
+            "kpi": {
+                "users": "Usuarios Totales",
+                "sessions": "Sesiones",
+                "pageviews": "Páginas Vistas",
+                "bounceRate": "Tasa de Rebote",
+                "totalUsers": "Usuarios totales",
+                "activeUsers": "Usuarios activos",
+                "newUsers": "Nuevos usuarios"
+            },
+            "chart": {
+                "title": "Resumen de Tráfico",
+                "description": "Usuarios y Sesiones en el tiempo"
+            },
+            "errors": {
+                "notConfigured": {
+                    "title": "GA4 No Conectado",
+                    "description": "Por favor solicita a tu administrador que configure el ID de Propiedad GA4 para tu compañía."
+                },
+                "generic": "Error"
+            },
+            "events": {
+                "title": "Eventos",
+                "eventCount": "Conteo de eventos",
+                "eventName": "Nombre del evento"
+            },
+            "engagement": {
+                "title": "Engagement",
+                "pageTitle": "Título de página"
+            },
+            "acquisition": {
+                "title": "Adquisición",
+                "totalUsers": "Total de usuarios",
+                "sessionSource": "Fuente de sesión"
+            },
+            "funnel": {
+                "title": "Embudo"
+            },
+            "performance": {
+                "title": "Rendimiento en el tiempo"
+            },
+            "searchEngines": {
+                "title": "Principales buscadores"
+            },
+            "aiEngines": {
+                "title": "Principales buscadores IA"
+            },
+            "aiPerformance": {
+                "title": "Rendimiento IA en el tiempo"
+            },
+            "contentPerformance": {
+                "title": "Rendimiento del contenido",
+                "pageTitle": "Título de página",
+                "fullUrl": "URL completa",
+                "engagedSessions": "Sesiones interactuadas",
+                "engagementRate": "Tasa de interacción"
+            },
+            "demographics": {
+                "gender": "Género",
+                "age": "Edad"
+            },
+            "geography": {
+                "title": "Geografía"
+            },
+            "acquisitionFlow": {
+                "title": "Flujo de adquisición de usuarios"
+            }
+        },
+        "seo": {
+            "kpi": {
+                "clicks": "Clics Orgánicos",
+                "impressions": "Impresiones",
+                "ctr": "CTR",
+                "queries": "Palabras Clave",
+                "position": "Posición Promedio"
+            },
+            "chart": {
+                "title": "Rendimiento en Búsquedas",
+                "description": "Clics e Impresiones en el tiempo",
+                "monthly": {
+                    "title": "Rendimiento Últimos 16 Meses",
+                    "description": "Tendencia mensual de clics e impresiones"
+                },
+                "legend": {
+                    "clicks": "Clics",
+                    "impressions": "Impresiones"
+                }
+            },
+            "errors": {
+                "notConfigured": {
+                    "title": "GSC No Conectado",
+                    "description": "Por favor solicita a tu administrador que configure el Dominio GSC para tu compañía."
+                },
+                "generic": "Error"
+            },
+            "tables": {
+                "queryPerformance": {
+                    "title": "Rendimiento de Consultas",
+                    "columns": {
+                        "query": "Consulta",
+                        "clicks": "Clics",
+                        "impressions": "Impresiones",
+                        "position": "Posición Prom."
+                    }
+                },
+                "pagePerformance": {
+                    "title": "Rendimiento de Páginas",
+                    "columns": {
+                        "page": "Página de Destino",
+                        "clicks": "Clics",
+                        "impressions": "Impresiones",
+                        "position": "Posición Prom."
+                    }
+                }
+            },
+            "device": {
+                "title": "Distribución por Dispositivo (últimos 6 meses)"
+            },
+            "countries": {
+                "title": "Principales Países",
+                "columns": {
+                    "country": "País",
+                    "clicks": "Clics"
+                }
+            },
+            "yearOverYear": {
+                "vsLastYear": "vs año anterior",
+                "title": "Comparativa Anual",
+                "description": "Compara el rendimiento actual con el mismo periodo del año anterior.",
+                "clicks": "Clics",
+                "chartTitle": "Tendencia Diaria (Mes Actual vs Año Anterior)",
+                "day": "Día"
+            },
+            "devices": {
+                "device": "Dispositivo",
+                "distribution": "Distribución",
+                "lastMonth": "Último mes",
+                "desktop": "Escritorio",
+                "mobile": "Móvil",
+                "tablet": "Tablet"
+            }
+        },
+        "ads": {
+            "totalSpend": "Inversión total",
+            "impressions": "Impresiones",
+            "clicks": "Clics",
+            "ctr": "CTR",
+            "cpc": "CPC",
+            "reach": "Alcance",
+            "performanceOverTime": "Rendimiento en el tiempo",
+            "topCampaigns": "Campañas principales",
+            "configureAd": "Configura tus cuentas de anuncios",
+            "noData": "No hay datos de anuncios disponibles.",
+            "active": "Activa",
+            "inactive": "Inactiva",
+            "table": {
+                "status": "Estado",
+                "campaign": "Campaña",
+                "spend": "Inversión",
+                "results": "Resultados",
+                "clicks": "Clics",
+                "linkCtr": "CTR (Enlace)",
+                "roas": "ROAS"
+            }
+        },
+        "social": {
+            "followers": "Seguidores",
+            "kpi": {
+                "engagement": "Interacción",
+                "engagementRate": "Tasa de interacción",
+                "avgDailyReach": "Alcance diario prom.",
+                "postsPerWeek": "Posts por semana",
+                "reach": "Alcance",
+                "avgPerPost": "Prom. por post",
+                "impressions": "Impresiones",
+                "avgWatchTime": "Tiempo prom. visto",
+                "totalWatchTime": "Tiempo total visto"
+            },
+            "chart": {
+                "title": "Alcance Diario (Facebook)",
+                "titleIg": "Alcance Diario (Instagram)",
+                "description": "Evolución del alcance orgánico vs pagado",
+                "dailyReach": "Evolución del alcance diario",
+                "engagementFb": "Interacción por Post (FB)",
+                "engagementIg": "Interacción por Post (IG)",
+                "engagementSubtitle": "Likes y comentarios en los últimos 10 posts"
+            },
+            "topPosts": {
+                "titleFb": "Contenido Destacado (Facebook)",
+                "titleIg": "Contenido Destacado (Instagram)",
+                "noCaption": "Sin descripción"
+            },
+            "demographics": {
+                "titleFb": "Demografía de la Audiencia (Facebook)",
+                "titleIg": "Demografía de la Audiencia (Instagram)",
+                "subtitleFb": "{count} seguidores totales",
+                "subtitleIg": "{count} seguidores totales",
+                "noDataNote": "Nota: Algunos datos demográficos pueden estar limitados.",
+                "cities": "Top Ciudades",
+                "countries": "Top Países",
+                "female": "Mujeres",
+                "male": "Hombres"
+            },
+            "selectClient": {
+                "title": "Selecciona un cliente",
+                "description": "Selecciona un cliente para ver sus métricas."
+            },
+            "errors": {
+                "notConfigured": {
+                    "title": "No configurado",
+                    "description": "Este cliente no tiene cuentas sociales conectadas."
+                },
+                "generic": "Error al cargar datos"
+            },
+            "postModal": {
+                "ageGender": "Distribución Edad/Género",
+                "generalInfo": "Información General",
+                "views": "Vistas",
+                "interactions": "Interacciones",
+                "description": "Descripción"
+            }
+        }
+    },
+    "categoriesPage": {
+        "title": "Administrar Categorías",
+        "subtitle": "Crea, edita o elimina categorías, asigna agentes y define prioridades activas.",
+        "createButton": "Crear categoría",
+        "loading": "Cargando categorías...",
+        "cardTitle": "Lista de Categorías",
+        "searchPlaceholder": "Buscar categorías...",
+        "table": {
+            "category": "Categoría",
+            "subcategory": "Subcategoría",
+            "activePriorities": "Prioridades activas",
+            "responsibleAgents": "Agentes responsables",
+            "actions": "Acciones",
+            "noPriorities": "Sin prioridades",
+            "notAssigned": "Sin asignar"
+        },
+        "modal": {
+            "createTitle": "Crear Categoría",
+            "editTitle": "Editar Categoría",
+            "category": "Categoría",
+            "categoryPlaceholder": "Seleccionar o escribir categoría...",
+            "subcategory": "Subcategoría",
+            "subcategoryPlaceholder": "Seleccionar o escribir subcategoría...",
+            "activePriorities": "Prioridades activas",
+            "responsibleAgents": "Agentes responsables",
+            "cancel": "Cancelar",
+            "save": "Guardar"
+        },
+        "messages": {
+            "loadError": "Error al cargar datos.",
+            "loadCategoriesError": "Error al obtener categorías.",
+            "createSuccess": "Categoría creada",
+            "updateSuccess": "Categoría actualizada",
+            "saveError": "Error al guardar la categoría.",
+            "deleteConfirm": "¿Eliminar esta categoría?",
+            "deleteSuccess": "Categoría eliminada.",
+            "deleteError": "Error al eliminar la categoría."
+        }
+    },
+    "clientsPage": {
+        "title": "Gestión de Clientes",
+        "configureMessages": "Configurar Mensajes",
+        "newClientButton": "Nuevo Cliente",
+        "searchPlaceholder": "Buscar cliente...",
+        "table": {
+            "brand": "Marca",
+            "reasonSocial": "Razón Social",
+            "planType": "Tipo de Plan",
+            "accountDirector": "Director de Cuenta",
+            "joinDate": "Fecha de Ingreso",
+            "mainContact": "Contacto Principal",
+            "sector": "Sector",
+            "potential": "Tier / Potencial",
+            "location": "Ubicación",
+            "budget": "Presupuesto ADS",
+            "monthlyAmount": "Monto Mensual",
+            "monthlyAdsBudget": "Presupuesto Ads",
+            "execution": "Ejecución",
+            "access": "Acceso",
+            "actions": "Acciones"
+        },
+        "totalMonthlyAmount": "Monto Mensual Total",
+        "totalClients": "Total Clientes",
+        "active": "Activos",
+        "statuses": {
+            "entered": "Ingresó",
+            "noUsers": "Sin usuarios",
+            "notEntered": "No ha ingresado",
+            "pendingFirstAccess": "Pendiente de primer acceso",
+            "noLogin": "Sin acceso"
+        },
+        "tooltips": {
+            "resendWelcome": "Reenviar bienvenida",
+            "resendAccessInvite": "Reenviar invitación de acceso",
+            "deactivateClient": "Desactivar cliente",
+            "activateClient": "Activar cliente",
+            "deleteClient": "Eliminar cliente"
+        },
+        "toasts": {
+            "resendingInvitation": "Reenviando invitación...",
+            "resendInvitationFailed": "No se pudo reenviar la invitación",
+            "resendInvitationSuccess": "Invitación reenviada",
+            "resendInvitationError": "Error al reenviar la invitación"
+        },
+        "messages": {
+            "loadError": "Error al cargar clientes."
+        }
+    },
+    "ticketDetailPage": {
+        "backButton": "Volver",
+        "buttons": {
+            "approveTicket": "Aprobar Ticket",
+            "pendingApproval": "Pendiente de aprobación",
+            "closeTicket": "Cerrar Ticket",
+            "edit": "Editar",
+            "save": "Guardar",
+            "cancel": "Cancelar",
+            "sendComment": "Enviar comentario"
+        },
+        "fields": {
+            "title": "Título",
+            "company": "Compañía",
+            "status": "Estado",
+            "category": "Categoría",
+            "selectCategory": "Selecciona una categoría",
+            "subcategory": "Caso de Soporte",
+            "selectSubcategory": "Selecciona un caso de soporte",
+            "priority": "Prioridad",
+            "selectPriority": "Selecciona una prioridad",
+            "assignedTo": "Asignado a",
+            "assignmentPending": "Asignación Pendiente",
+            "currentResolutionDate": "Fecha resolución actual",
+            "notDefined": "No definida",
+            "modifiedResolutionDate": "Fecha resolución modificada",
+            "reassignTo": "Reasignar a",
+            "notAssigned": "Sin asignar",
+            "description": "Descripción",
+            "currentFiles": "Archivos actuales",
+            "noAttachments": "Sin archivos adjuntos",
+            "attachFiles": "Adjuntar archivos",
+            "clickToAttach": "Haz clic para adjuntar archivos",
+            "fileTypes": "PDF, imágenes, Word, Excel (puedes subir varios)",
+            "newFiles": "Archivos nuevos ({count})",
+            "remove": "Quitar",
+            "attachedFiles": "Archivos adjuntos"
+        },
+        "statuses": {
+            "ABIERTO": "ABIERTO",
+            "EN PROGRESO": "EN PROGRESO",
+            "ESPERA AGENTE": "ESPERA AGENTE",
+            "ESPERA CLIENTE": "ESPERA CLIENTE",
+            "SOLUCIONADO": "SOLUCIONADO",
+            "APROBADO CLIENTE": "APROBADO CLIENTE",
+            "CERRADO": "CERRADO"
+        },
+        "comments": {
+            "title": "Comentarios ({count})",
+            "placeholder": "Escribe un comentario...",
+            "sendButton": "Enviar comentario"
+        },
+        "messages": {
+            "autoApproved": "Ticket aprobado automáticamente por el cliente",
+            "loadError": "No se pudieron cargar los datos del ticket.",
+            "loadSubcategoriesError": "Error al cargar casos de soporte.",
+            "loadPrioritiesError": "Error al cargar prioridades.",
+            "agentAssigned": "Agente asignado automáticamente: {name}",
+            "noAgentsAvailable": "No hay agentes asignados a esta categoría/subcategoría",
+            "agentAssignError": "Error al obtener agente asignado",
+            "updateSuccess": "Ticket actualizado correctamente.",
+            "updateError": "No se pudieron guardar los cambios.",
+            "closeConfirm": "¿Cerrar este ticket?",
+            "closeSuccess": "Ticket cerrado correctamente",
+            "closeError": "No se pudo cerrar el ticket.",
+            "approveConfirm": "¿Aprobar este ticket como resuelto?",
+            "approveSuccess": "Ticket aprobado correctamente por el cliente",
+            "approveError": "No se pudo aprobar el ticket.",
+            "commentSuccess": "Comentario enviado correctamente.",
+            "commentError": "Error al enviar comentario."
+        }
+    },
+    "dataTable": {
+        "searchPlaceholder": "Buscar...",
+        "filters": "Filtros",
+        "clearFilters": "Limpiar filtros",
+        "rowsCount": "{filtered} de {total} filas",
+        "page": "Página",
+        "of": "de",
+        "first": "« Primero",
+        "previous": "‹ Anterior",
+        "next": "Siguiente ›",
+        "last": "Último »",
+        "perPage": "/ pág."
+    },
+    "newClientPage": {
+        "backButton": "← Volver al listado",
+        "title": "Crear Nuevo Cliente",
+        "subTitle": "Sistema de Gestión Comercial",
+        "stepOf": "Paso {current} de {total}",
+        "loading": "Cargando...",
+        "select": "Seleccionar...",
+        "yes": "Sí",
+        "no": "No",
+        "buttons": {
+            "back": "Anterior",
+            "next": "Siguiente",
+            "finish": "Finalizar",
+            "cancel": "Cancelar"
+        },
+        "steps": {
+            "step1": "Info General",
+            "step2": "Info Comercial",
+            "step3": "Info Contractual",
+            "step4": "Info Servicios",
+            "step5": "Info Equipo",
+            "step6": "Info Documentación",
+            "step5Subtitle": "Roles asociados y asignaciones",
+            "step6Subtitle": "Manual de marca y accesos"
+        },
+        "sections": {
+            "generalInfo": "Información Básica del Cliente",
+            "contractualInfo": "Información Contractual del Cliente",
+            "serviceComponents": "Componentes del Servicio",
+            "platforms": "Accesos y Plataformas",
+            "commercialInfo": "Información Comercial del Cliente",
+            "accountingInfo": "Información Contable del Cliente",
+            "primaryContact": "Información Contacto Clave - Primario",
+            "secondaryContact": "Información Contacto Clave - Secundario"
+        },
+        "table": {
+            "platform": "Plataforma",
+            "user": "Usuario",
+            "password": "Clave",
+            "email": "Email"
+        },
+        "fields": {
+            "clientType": "Tipo de cliente",
+            "sector": "Sector del cliente",
+            "nature": "Naturaleza del cliente",
+            "country": "País",
+            "countryHeadquarters": "País (Casa Matriz)",
+            "city": "Ciudad",
+            "cityHeadquarters": "Ciudad (Casa Matriz)",
+            "address": "Dirección física cliente",
+            "potential": "Potencial del cliente",
+            "size": "Tamaño del cliente",
+            "source": "Fuente del negocio (Canal)",
+            "startDate": "Fecha de inicio de contrato",
+            "endDate": "Fecha finalización de contrato",
+            "duration": "Duración del contrato (días)",
+            "monthlyAmount": "Monto mensual neto",
+            "brandManual": "Manual de Marca",
+            "brandManualHelp": "¿El cliente ha proporcionado los lineamientos?",
+            "clientName": "Nombre de cliente",
+            "idType": "Tipo de identificación",
+            "idNumber": "Número de identificación",
+            "phone": "Teléfono del cliente (celular)",
+            "billingEmail": "Dirección correo electrónico para facturación",
+            "contactName": "Nombre y apellido",
+            "contactRole": "Cargo / Rol en el Proyecto",
+            "contactPhone": "Teléfono del contacto (celular)",
+            "client": "Cliente *",
+            "clientPlaceholder": "Nombre del cliente",
+            "planType": "Tipo de Plan",
+            "objective": "Objetivo",
+            "accountDirector": "Account Director",
+            "trafficker": "Trafficker",
+            "designer": "Diseñador",
+            "serviceTechnology": "Servicio Tecnología",
+            "idc": "IDC",
+            "committeeStrategy": "Comité Interno de Estrategia",
+            "committeeBrand": "Comité de Marca",
+            "committeeTraffic": "Comité de Tráfico",
+            "committeeCreation": "Comité de Creación",
+            "committeeWebmaster": "Comité de Web Master",
+            "committeeAlignment": "Comité de Alineación",
+            "workshopBrand": "Taller Estratégico de Marca",
+            "pmd": "Plan de Marketing Digital (PMD)",
+            "brandContent": "Contenido Digital Brand Marketing",
+            "growthContent": "Contenido Digital Growth Marketing",
+            "automationMarketing": "Automatización Marketing",
+            "emailMarketing": "Gestión Email Marketing",
+            "whatsappMarketing": "Gestión WhatsApp Marketing",
+            "socialMedia": "Gestión de Redes Sociales",
+            "landingPages": "Diseño Landing Pages",
+            "teleMarketing": "Gestión Telemarketing",
+            "socialAdsCampaigns": "Gestión de Campañas en Social Ads",
+            "googleAdsCampaigns": "Gestión de Campañas en Google Ads",
+            "ecommercePlatform": "Plataforma eCommerce",
+            "seo": "SEO",
+            "reportStrategy": "Reporte de Estrategia Digital",
+            "reportWebmaster": "Reporte de Web Master",
+            "consultancy": "Consultoría de Marca",
+            "crmTool": "Gestión CRM",
+            "entryDate": "Fecha de Ingreso",
+            "mainContactName": "Contacto Principal - Nombre",
+            "mainContactEmail": "Contacto Principal - Email",
+            "mainContactPhone": "Teléfono del contacto (celular)",
+            "averageTicket": "Ticket promedio",
+            "purchaseRecurrence": "Recurrencia de compra x año",
+            "customerLifetimeYears": "Duración promedio en años cliente",
+            "ltv": "LTV",
+            "website": "Sitio Web",
+            "billingPhone": "Teléfono del cliente de facturación (celular)",
+            "startDateContract": "Fecha de inicio de contrato / suscripción",
+            "endDateContract": "Fecha finalización de contrato / suscripción",
+            "durationContract": "Duración del contrato / suscripción (días)",
+            "monthlyAmountNet": "Monto mensual neto (antes de impuestos después de retenciones)",
+            "monthlyAdsBudget": "Presupuesto mensual ADS",
+            "reasonSocial": "Nombre de cliente (Razón Social)",
+            "name": "Nombre",
+            "currency": "Moneda",
+            "phonePrefix": "Prefijo",
+            "extension": "Extensión"
+        },
+        "placeholders": {
+            "companyName": "Ej: AGENCIA MT",
+            "website": "https://ejemplo.com",
+            "address": "CALLE 123...",
+            "selectCity": "Seleccionar ciudad...",
+            "selectCountryFirst": "Primero selecciona país",
+            "searchComponent": "BUSCAR COMPONENTE...",
+            "manualFile": "Seleccionar archivo manual"
+        },
+        "labels": {
+            "companyName": "Nombre de la Empresa",
+            "website": "Sitio Web",
+            "contractBudget": "Presupuesto de Pauta",
+            "uploadGuidelines": "Cargar archivo de lineamientos",
+            "selectFile": "Seleccionar archivo",
+            "clearSelection": "Limpiar Selección",
+            "selected": "Seleccionados:",
+            "components": "componentes"
+        },
+        "messages": {
+            "catalogError": "Error al cargar opciones del catálogo.",
+            "missingFields": "Faltan campos obligatorios.",
+            "creating": "Creando cliente...",
+            "createSuccess": "Cliente creado exitosamente 🎉",
+            "createError": "Error al finalizar el registro"
+        }
+    },
+    "clientDetailPage": {
+        "loading": "Cargando...",
+        "notFound": "No se encontró el cliente solicitado.",
+        "backToList": "Volver al listado",
+        "registeredOn": "Registrado el",
+        "buttons": {
+            "back": "Volver",
+            "edit": "Editar",
+            "save": "Guardar",
+            "cancel": "Cancelar"
+        },
+        "sections": {
+            "generalInfo": "Información General",
+            "mainContact": "Contacto Principal",
+            "team": "Equipo Asignado",
+            "committees": "Comités y Estrategia",
+            "marketing": "Marketing y Contenido",
+            "campaigns": "Campañas y Reportes",
+            "integrations": "Integraciones"
+        },
+        "fields": {
+            "select": "Seleccionar...",
+            "planType": "Tipo de Plan",
+            "objective": "Objetivo",
+            "entryDate": "Fecha de Ingreso",
+            "idc": "IDC",
+            "name": "Nombre",
+            "email": "Email",
+            "phone": "Teléfono",
+            "accountDirector": "Account Director",
+            "trafficker": "Trafficker",
+            "designer": "Diseñador",
+            "serviceTechnology": "Servicio Tecnología",
+            "committeeStrategy": "Comité de Estrategia",
+            "committeeBrand": "Comité de Marca",
+            "committeeTraffic": "Comité de Tráfico",
+            "committeeCreation": "Comité de Creación",
+            "committeeWebmaster": "Comité de Web Master",
+            "committeeAlignment": "Comité de Alineación",
+            "workshopBrand": "Taller de Marca",
+            "pmd": "PMD",
+            "socialMedia": "Gestión de Redes Sociales",
+            "teleMarketing": "Telemarketing",
+            "landingPages": "Landing Pages",
+            "socialAdsCampaigns": "Gestión de Campañas en Social Ads",
+            "googleAdsCampaigns": "Gestión de Campañas en Google Ads",
+            "yes": "Sí",
+            "no": "No"
+        },
+        "messages": {
+            "errorClient": "Error cliente.",
+            "errorCatalog": "Error al cargar catálogo.",
+            "errorLoading": "Error al cargar información.",
+            "saving": "Guardando cambios...",
+            "errorSaving": "Error al guardar.",
+            "saveSuccess": "Cambios guardados correctamente"
+        },
+        "integrations": {
+            "title": "Integraciones",
+            "googleBusiness": "Google Business Profile",
+            "connect": "Conectar",
+            "disconnect": "Desconectar",
+            "selectLocation": "Seleccione una ubicación",
+            "selectPlaceholder": "Seleccione...",
+            "noCode": "Sin código",
+            "trackingIds": "IDs de Seguimiento",
+            "ga4": "GA4 Property",
+            "gsc": "GSC Domain",
+            "googleAds": "Google Ads",
+            "metaAds": "Meta Ad Acc",
+            "metaPage": "Meta Page ID",
+            "instagram": "Instagram ID",
+            "credentials": "Credenciales",
+            "access": "Accesos",
+            "add": "Añadir",
+            "platform": "Plataforma",
+            "userEmail": "Usuario/Email",
+            "password": "Clave",
+            "copy": "Copiar",
+            "copied": "Copiado",
+            "metaConnection": "Conexión Meta",
+            "linkedInConnection": "Conexión LinkedIn"
+        },
+        "budget": {
+            "consumed_real": "PPTO ADS CONSUMIDO (REAL)",
+            "planned_consumption": "CONSUMO PLANIFICADO",
+            "difference_vs_real": "Diferencia vs Real",
+            "investment_this_month": "Inversión este mes"
+        }
+    },
+    "common": {
+        "loading": "Cargando...",
+        "save": "Guardar",
+        "cancel": "Cancelar",
+        "delete": "Eliminar",
+        "edit": "Editar",
+        "close": "Cerrar",
+        "confirm": "Confirmar",
+        "search": "Buscar",
+        "filter": "Filtrar",
+        "clear": "Limpiar",
+        "back": "Atrás",
+        "next": "Siguiente",
+        "previous": "Anterior",
+        "submit": "Enviar",
+        "refresh": "Actualizar",
+        "actions": "Acciones",
+        "details": "Detalles",
+        "yes": "Sí",
+        "no": "No"
+    },
+    "api": {
+        "errors": {
+            "unauthorized": "No autorizado",
+            "companyIdNotFound": "No se pudo determinar company_id del usuario",
+            "ticketNotFound": "Ticket no encontrado o sin permisos",
+            "noEditPermission": "No tienes permisos para editar este ticket",
+            "missingFields": "Faltan campos requeridos",
+            "commentRequired": "El comentario es obligatorio",
+            "internalError": "Error interno del servidor"
+        },
+        "messages": {
+            "statusChanged": "🔄 Estado cambiado de \"{oldStatus}\" a \"{newStatus}\" por {author}",
+            "autoApproved": "✅ Ticket aprobado automáticamente por el cliente después de 2 días.",
+            "autoStatusChange": "🔄 Estado cambiado automáticamente a \"{status}\" por {author}",
+            "systemAutomatic": "Sistema Automático",
+            "ticketUpdated": "Ticket actualizado"
+        }
+    },
+    "catalogAdmin": {
+        "title": "Gestión de Componentes",
+        "subtitle": "Configuración Maestra del Sistema",
+        "newOption": "Nueva Opción",
+        "searchPlaceholder": "Escribe para buscar una opción...",
+        "found": "ENCONTRADAS",
+        "categories": "Categorías",
+        "createTitle": "Nueva Opción",
+        "editTitle": "Actualizar Registro",
+        "location": "Ubicación",
+        "order": "ORDEN {priority}",
+        "namePlaceholder": "Ej: Multinacional",
+        "status": {
+            "active": "ACTIVO",
+            "inactive": "INACTIVO"
+        },
+        "sections": {
+            "serviceArchitecture": "Arquitectura de Servicios",
+            "globalStructure": "Estructura Global de Procesos",
+            "moduleConfig": "Configuración de Módulo",
+            "configModules": "Módulos de Configuración"
+        },
+        "modules": {
+            "general": "INFO GENERAL",
+            "commercial": "INFO COMERCIAL",
+            "contractual": "INFO CONTRACTUAL",
+            "serviceComponents": "COMPONENTES DE SERVICIO",
+            "documentation": "DOCUMENTACIÓN"
+        },
+        "modals": {
+            "hierarchy": "Jerarquía del Componente",
+            "identity": "Identidad y Descripción",
+            "manager": "Rol Gestor",
+            "team": "Roles Asociados",
+            "support": "Configuración de Tickets",
+            "macroCategory": "Macro Categoría",
+            "category": "Categoría",
+            "subcategory": "Subcategoría",
+            "priority": "Prioridad en Jerarquía",
+            "singleSelect": "Selección Única",
+            "componentName": "Nombre del Componente",
+            "detailedDescription": "Descripción Detallada",
+            "selectManager": "Selecciona el rol gestor",
+            "managerTooltip": "Este rol será el COMMANDER del componente. Recibirá notificaciones críticas y gestionará las aprobaciones finales.",
+            "teamRolesTitle": "Roles Asociados",
+            "selectedCount": "{count} Seleccionados",
+            "supportMotifs": "Casos de Soporte",
+            "addMotif": "Agregar Nuevo Caso de Soporte",
+            "motifPlaceholder": "Ej: Error en pasarela, Cambio de fecha...",
+              "registeredMotifs": "Casos de Soporte Registrados ({count})",
+              "noMotifs": "No hay casos de soporte agregados",
+              "motifTooltip": "Define cada caso de soporte junto con su prioridad de ticket predeterminada. Esto ayudará a que los problemas críticos se atiendan con urgencia.",
+              "motifOrderTooltip": "Usa el campo de orden para definir libremente la posición en que aparecerá cada caso al crear tickets.",
+              "editDetail": "Editar Detalle",
+            "newRecord": "Nuevo Registro",
+            "serviceManagement": "GESTIÓN DE SERVICIOS",
+            "masterCatalog": "CATÁLOGO MAESTRO",
+            "renameCategory": "Renombrar Categoría",
+            "newCategory": "Nueva Categoría",
+            "editEntity": "Editar {entity}",
+            "macroPlaceholder": "Ej. AGENDA",
+            "categoryPlaceholder": "Ej. CONSULTORÍA",
+            "subcategoryPlaceholder": "Ej. PREPRODUCCIÓN",
+            "bulkMetricsTitle": "Metricas masivas para esta subcategoria",
+            "metricsCountLabel": "metricas",
+            "metricLabel": "Metrica",
+            "metricPlaceholder": "Ej. Leads generados",
+            "classLabel": "Clase",
+            "typeLabel": "Tipo",
+            "sourceLabel": "Fuente",
+            "selectPlaceholder": "Seleccionar...",
+            "specifyTypePlaceholder": "Especifica tipo...",
+            "specifySourcePlaceholder": "Especifica fuente...",
+            "noMetricsRegistered": "Sin metricas registradas",
+            "bulkMetricsHint": "Al guardar, estas metricas se aplican a todos los componentes de la subcategoria.",
+            "kpiStepTitle": "Metricas",
+            "kpiStepDescription": "Define las metricas de seguimiento para este componente",
+            "kpiEditingIndicator": "Editando indicador",
+            "kpiAddIndicator": "Agregar nuevo indicador",
+            "kpiUpdateButton": "Actualizar",
+            "kpiAddMetricButton": "Agregar metrica",
+            "kpiRegisteredIndicators": "Indicadores registrados - {count}",
+            "kpiNoIndicatorsYet": "Sin indicadores aun",
+            "actionsLabel": "Acciones",
+            "singleModeExclusive": "Exclusivo",
+            "singleModeMultiple": "Multiple",
+            "selectionModeSingleTitle": "Modo: Seleccion unica",
+            "selectionModeMultipleTitle": "Modo: Seleccion multiple",
+            "componentNamePlaceholder": "Ej. REUNIÓN INICIAL DE BIENVENIDA",
+            "descriptionPlaceholder": "Describe el alcance y objetivo de este componente de servicio...",
+            "optionPlaceholder": "Ej: Multinacional"
+        },
+        "fields": {
+            "name": "Nombre Descriptivo",
+            "priority": "Orden de Prioridad"
+        },
+        "categoryLabels": {
+            "client_type": "Tipo de Cliente",
+            "tipo_persona": "Tipo de Persona",
+            "sector": "Sectores",
+            "nature": "Naturalezas",
+            "id_type": "Tipos de ID",
+            "contact_type": "Tipos de Contacto",
+            "tier": "Tiers / Potencial",
+            "size": "Tamaños",
+            "source": "Fuentes",
+            "internal_role": "Roles Internos (Agencia)",
+            "external_role": "Cargos",
+            "external_charge": "Cargos en la Empresa (Cliente)",
+            "plan_type": "Tipos de Plan",
+            "objective": "Objetivos",
+            "service_technology": "Tecnología / Módulos",
+            "automation_tool": "Herramientas de Automatización",
+            "crm_tool": "Herramientas CRM",
+            "ecommerce_platform": "Plataformas E-commerce",
+            "ad_platform": "Plataformas de Anuncios",
+            "google_ads_campaigns": "Campañas de Google",
+            "service_components": "Componentes de Servicio",
+            "client_metrics": "Métricas / KPIs",
+            "currency": "Monedas",
+            "country": "Países",
+            "city": "Ciudades",
+            "platform": "Plataformas (Cuentas)",
+            "phone_prefix": "Prefijos Telefónicos",
+            "nivel_contacto": "Nivel de Contacto"
+        },
+        "buttons": {
+            "save": "Guardar",
+            "create": "Crear Opción",
+            "update": "Actualizar",
+            "first": "Crear el primer registro",
+            "addOption": "Añadir Opción",
+            "newCategory": "Nueva Categoría",
+            "addComponent": "Añadir Componente",
+            "sortByPriority": "Ordenar por prioridad",
+            "cancel": "Cancelar",
+            "delete": "Eliminar",
+            "continue": "CONTINUAR",
+            "back": "Volver",
+            "finish": "FINALIZAR REGISTRO",
+            "saveAll": "GUARDAR TODO"
+        },
+        "messages": {
+            "noResults": "Sin registros activos",
+            "empty": "No hay opciones disponibles en la categoría",
+            "confirmDelete": "¿Estás seguro de eliminar esta opción?",
+            "saveSuccess": "Guardado correctamente",
+            "deleteSuccess": "Eliminado correctamente",
+            "loadError": "Error al cargar catálogo",
+            "updateSuccess": "Configuración de subcategoría actualizada",
+            "updateError": "Error al actualizar subcategoría",
+            "deactivated": "Desactivado",
+            "activated": "Activado",
+            "statusError": "Error al cambiar estado",
+            "connectionError": "Error de conexión",
+            "networkError": "Error de red",
+            "createSuccess": "Registrado con éxito",
+            "saveError": "Error al guardar",
+            "categoryDeleted": "Categoría eliminada correctamente",
+            "categoryDeleteError": "Error al eliminar la categoría",
+            "loadingComponents": "Cargando componentes...",
+            "noComponents": "No hay componentes en esta categoría",
+            "confirmDeleteSpecific": "¿Estás seguro de eliminar \"{name}\"?",
+            "confirmDeleteGroup": "¿Estás seguro de eliminar la categoría \"{name}\" y todos sus componentes?",
+            "confirmDeleteFunction": "¿Estás seguro de eliminar la función \"{name}\" y todas sus categorías?",
+            "confirmDeleteSubcategory": "¿Estás seguro de eliminar la subcategoría \"{name}\" y sus componentes?",
+            "motifExists": "Este caso de soporte ya existe",
+            "motifsSorted": "Casos de soporte ordenados por prioridad",
+            "selectPriority": "Selecciona al menos una prioridad",
+            "metricRequired": "La metrica es obligatoria",
+            "classRequired": "Selecciona la clase",
+            "bulkKpiSyncSummary": "Listo. Agregadas: {created}, eliminadas: {deleted}, ya asignadas: {repeated}.",
+            "bulkKpiSyncNoNew": "Sin nuevas metricas por repetidas en: {components}",
+            "loading": "Cargando...",
+            "saved": "Guardado"
+        }
+    },
+    "roleComponents": {
+        "title": "Roles y Componentes",
+        "subtitle": "Administrar relaciones entre roles y servicios",
+        "newRole": "Nuevo Rol",
+        "internalRoles": "Roles Internos ({count})",
+        "searchRole": "Buscar rol...",
+        "noRoles": "No hay roles disponibles",
+        "assignedComponents": "{count} componentes asignados",
+        "selectRole": "Selecciona un Rol",
+        "selectRoleDesc": "Elige un rol del panel izquierdo para ver y editar los componentes de servicio asignados",
+        "selectedComponents": "{selected} de {total} componentes seleccionados",
+        "saveChanges": "Guardar Cambios",
+        "searchComponent": "Buscar componente...",
+        "selectAll": "Seleccionar todos",
+        "clear": "Limpiar",
+        "editRole": "Editar Rol",
+        "roleConfig": "Configuración de rol interno",
+        "roleName": "Nombre del Rol *",
+        "roleNamePlaceholder": "Ej. ACCOUNT DIRECTOR",
+        "description": "Descripción (opcional)",
+        "descriptionPlaceholder": "Descripción del rol...",
+        "createRole": "Crear Rol",
+        "messages": {
+            "loadError": "Error al cargar datos",
+            "connectionError": "Error de conexión",
+            "savingAssignments": "Guardando asignaciones...",
+            "assignmentsSaved": "Asignaciones guardadas correctamente",
+            "saveError": "Error al guardar",
+            "nameRequired": "El nombre es requerido",
+            "savingRole": "Guardando rol...",
+            "roleUpdated": "Rol actualizado",
+            "roleCreated": "Rol creado",
+            "confirmDelete": "¿Estás seguro de eliminar el rol \"{name}\"? Esta acción eliminará todas sus asignaciones.",
+            "deletingRole": "Eliminando rol...",
+            "roleDeleted": "Rol eliminado",
+            "deleteError": "Error al eliminar"
+        }
+    },
+    "selectMetaPage": {
+        "title": "Selecciona una Página de Facebook",
+        "subtitle": "Elige la página que deseas conectar con este cliente para analítica y gestión.",
+        "loading": "Cargando páginas...",
+        "error": "Error al cargar las páginas. Intenta nuevamente.",
+        "retryButton": "Reintentar",
+        "noPages": "No se encontraron páginas de Facebook.",
+        "permissionsTip": "Asegúrate de haber otorgado los permisos necesarios a nuestra aplicación.",
+        "backButton": "Volver al Cliente",
+        "connectSuccess": "Página conectada exitosamente",
+        "connectError": "Error al conectar la página",
+        "selectButton": "Seleccionar",
+        "instagramConnected": "Instagram Conectado"
+    },
+    "rolePage": {
+        "loading": "Cargando Catálogo...",
+        "title": "Catálogo de Roles",
+        "rolesCount": "{count} ROLES ACTIVOS",
+        "subtitle": "Estructura de Permisos del Sistema",
+        "searchPlaceholder": "BUSCAR ROL...",
+        "newRole": "Nuevo Rol",
+        "sectionTitle": "Roles del Sistema e Internos",
+        "noRoles": "No se encontraron roles",
+        "deleteModal": {
+            "title": "¿Eliminar Perfil?",
+            "description": "Esta acción eliminará permanentemente el rol. Los usuarios asociados a este perfil podrían perder accesos críticos.",
+            "cancel": "CANCELAR",
+            "confirm": "ELIMINAR ROL"
+        },
+        "card": {
+            "active": "ACTIVO",
+            "inactive": "INACTIVO",
+            "system": "SISTEMA",
+            "noDescription": "SIN DESCRIPCIÓN DISPONIBLE PARA ESTE PERFIL.",
+            "predefined": "PREDEFINIDO",
+            "custom": "PERSONALIZADO"
+        },
+        "messages": {
+            "loadError": "Error al cargar los roles",
+            "deleteSuccess": "Rol eliminado correctamente",
+            "deleteError": "Error al eliminar el rol"
+        }
+    },
+    "funnels": {
+        "title": "Embudos y Retorno de Inversión",
+        "selectClient": "Selecciona un cliente para ver sus embudos y retorno de inversión",
+        "roi": {
+            "title": "Retorno de Inversión",
+            "ltv": "LTV",
+            "newRevenue": "Ingresos Nuevos",
+            "roiTotal": "ROI (Total)",
+            "roasAds": "ROAS (Pauta)",
+            "whatIs": "¿Qué es el {type}?",
+            "roiDesc": "El ROI (Return on Investment) en marketing digital es un indicador que mide la rentabilidad de una inversión en campañas o acciones digitales. Se calcula comparando la ganancia obtenida frente al dinero invertido, normalmente con la fórmula: (Ingresos – Inversión) / Inversión × 100. Permite saber si una estrategia (como pauta en Meta, Google Ads o email marketing) realmente está generando beneficios y qué tan eficiente es el presupuesto utilizado.",
+            "roasDesc": "El ROAS (Return on Ad Spend) en marketing digital es un indicador que mide cuánto ingreso se genera por cada peso invertido específicamente en publicidad paga. Se calcula con la fórmula: Ingresos atribuidos a la pauta / Inversión publicitaria. Por ejemplo, un ROAS de 4 significa que por cada $1 invertido en anuncios se generaron $4 en ventas. Es útil para evaluar la eficiencia directa de campañas en plataformas como Google Ads o Meta Ads.",
+            "videoExplainer": "Video Explicativo",
+            "watchOnYoutube": "Ver en YouTube"
+        },
+        "totals": {
+            "title": "Totales — Todos los Canales",
+            "invested": "Invertido",
+            "reach": "Alcance",
+            "clicks": "Clics",
+            "conversions": "Conversiones",
+            "effectiveLeads": "Leads Efectivos",
+            "sales": "Ventas (Cierres)",
+            "cost": "Costo",
+            "vsMarket": "{label} Vs mercado",
+            "aboveAverage": "Sobre el promedio",
+            "belowAverage": "Bajo el promedio",
+            "market": "Mercado",
+            "ctrLabel": "CTR",
+            "convRate": "% Conv",
+            "qualityRate": "% Calidad",
+            "closeRate": "% Cierre"
+        },
+        "channels": {
+            "googleAds": "GOOGLE ADS",
+            "meta": "META",
+            "seo": "SEO",
+            "searchNetwork": "Red de Búsqueda",
+            "facebookInstagram": "Facebook / Instagram",
+            "organicSearch": "Búsqueda Orgánica Google",
+            "total": "TOTALES"
+        },
+        "steps": {
+            "reach": "Alcance",
+            "impressions": "Impresiones",
+            "clicks": "Clics",
+            "visits": "Visitas",
+            "conversions": "Conversiones",
+            "leads": "Leads",
+            "effectiveLeads": "Leads Efectivos",
+            "qualified": "Calificados",
+            "sales": "Ventas",
+            "closed": "Cierres"
+        },
+        "months": {
+            "1": "Enero",
+            "2": "Febrero",
+            "3": "Marzo",
+            "4": "Abril",
+            "5": "Mayo",
+            "6": "Junio",
+            "7": "Julio",
+            "8": "Agosto",
+            "9": "Septiembre",
+            "10": "Octubre",
+            "11": "Noviembre",
+            "12": "Diciembre"
+        },
+        "costPerConv": "Costo/Conv",
+        "config": {
+            "title": "Configurar {channel}",
+            "metrics": "Métricas del Canal",
+            "save": "Guardar",
+            "saving": "Guardando...",
+            "cancel": "Cancelar"
+        }
+    },
+    "chatbotPage": {
+        "title": "Asistente IA",
+        "subtitle": "Asistente conversacional de Growth Hub para atencion al cliente y soporte.",
+        "context": {
+            "title": "Contexto que se enviara",
+            "description": "Estos valores se adjuntan automaticamente en cada solicitud.",
+            "loading": "Cargando tu contexto...",
+            "company": "Empresa",
+            "user": "Usuario",
+            "email": "Correo",
+            "companyCode": "Codigo de empresa",
+            "notAvailable": "No disponible"
+        },
+        "form": {
+            "title": "Detalles de la solicitud",
+            "description": "Escribe el nombre y la descripcion. La conclusion se genera como borrador y puedes editarla.",
+            "requestName": "Nombre de la solicitud",
+            "requestNamePlaceholder": "Ejemplo: Falla de acceso en reportes del dashboard",
+            "requestDescription": "Descripcion de la solicitud",
+            "requestDescriptionPlaceholder": "Describe el problema, el impacto y el resultado esperado.",
+            "conclusion": "Conclusion",
+            "conclusionPlaceholder": "Vista previa de conclusion generada",
+            "regenerate": "Regenerar conclusion",
+            "hint": "El asistente responde directamente desde la app para reducir latencia.",
+            "send": "Enviar al asistente",
+            "sending": "Enviando..."
+        },
+        "messages": {
+            "validation": "Completa el nombre y la descripcion de la solicitud.",
+            "sendSuccess": "Mensaje enviado correctamente al asistente.",
+            "sendError": "No se pudo obtener una respuesta del asistente."
+        }
+    }
+}

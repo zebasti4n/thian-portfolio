@@ -1,0 +1,72 @@
+name: Build and Push Docker Image
+
+on:
+  push:
+    branches: [ "main" ]
+
+env:
+  REGISTRY: ghcr.io
+  # This will be overridden by the lowercase step
+  IMAGE_NAME: ${{ github.repository }}
+
+jobs:
+  build-and-push-image:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Log in to the Container registry
+        uses: docker/login-action@v3
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Lowercase image name
+        run: |
+          echo "IMAGE_NAME=${GITHUB_REPOSITORY,,}" >> ${GITHUB_ENV}
+
+      - name: Extract metadata (tags, labels) for Docker
+        id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+          tags: |
+            type=raw,value=latest,enable={{is_default_branch}}
+            type=sha
+
+      - name: Build and push Docker image
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          build-args: |
+             NODE_ENV=production
+             DATABASE_URL=${{ secrets.DATABASE_URL }}
+             NEXT_PUBLIC_SUPABASE_URL=${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+             NEXT_PUBLIC_SUPABASE_ANON_KEY=${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+             SUPABASE_SERVICE_ROLE_KEY=${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+             NEXT_PUBLIC_API_URL=${{ secrets.NEXT_PUBLIC_API_URL }}
+             CORS_ORIGIN=${{ secrets.CORS_ORIGIN }}
+             COOKIE_SECURE=${{ secrets.COOKIE_SECURE }}
+             COOKIE_SAME_SITE=${{ secrets.COOKIE_SAME_SITE }}
+             NEXT_PUBLIC_API_ORIGIN=${{ secrets.NEXT_PUBLIC_API_ORIGIN }}
+             NEXT_PUBLIC_LOGO_URL=${{ secrets.NEXT_PUBLIC_LOGO_URL }}
+             BREVO_API_KEY=${{ secrets.BREVO_API_KEY }}
+             GOOGLE_CLIENT_ID=${{ secrets.GOOGLE_CLIENT_ID }}
+             GOOGLE_CLIENT_SECRET=${{ secrets.GOOGLE_CLIENT_SECRET }}
+             META_APP_ID=${{ secrets.META_APP_ID }}
+             META_APP_SECRET=${{ secrets.META_APP_SECRET }}
+             META_SYSTEM_USER_TOKEN=${{ secrets.META_SYSTEM_USER_TOKEN }}
+             GOOGLE_AI_API_KEY=${{ secrets.GOOGLE_AI_API_KEY }}
+             OPENAI_API_KEY=${{ secrets.OPENAI_API_KEY }}
+             LINKEDIN_CLIENT_ID=${{ secrets.LINKEDIN_CLIENT_ID }}
+             LINKEDIN_CLIENT_SECRET=${{ secrets.LINKEDIN_CLIENT_SECRET }}
+             OAUTH_REDIRECT_BASE=${{ secrets.OAUTH_REDIRECT_BASE }}

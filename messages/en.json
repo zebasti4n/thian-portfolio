@@ -1,0 +1,1926 @@
+{
+    "auth": {
+        "login": {
+            "title": "Sign In",
+            "email": "Email",
+            "emailPlaceholder": "Enter your email",
+            "password": "Password",
+            "passwordPlaceholder": "••••••••",
+            "forgotPassword": "Forgot your password?",
+            "submit": "Sign In",
+            "submitting": "Signing in...",
+            "errors": {
+                "loginFailed": "Login failed",
+                "sessionValidation": "Could not validate session",
+                "connectionError": "Connection error with server"
+            }
+        },
+        "forgotPassword": {
+            "title": "Recover Password",
+            "emailLabel": "Email",
+            "emailPlaceholder": "youremail@company.com",
+            "submit": "Send Link",
+            "submitting": "Sending…",
+            "successMessage": "We sent you a link to:",
+            "checkInbox": "Check your inbox and follow the instructions.",
+            "errors": {
+                "sendFailed": "Could not send email."
+            }
+        },
+        "changePassword": {
+            "title": "Change Password",
+            "currentPassword": "Current Password",
+            "currentPasswordPlaceholder": "Enter your current password",
+            "newPassword": "New Password",
+            "newPasswordPlaceholder": "Enter the new password",
+            "confirmPassword": "Confirm New Password",
+            "confirmPasswordPlaceholder": "Repeat the new password",
+            "submit": "Change Password",
+            "submitting": "Updating...",
+            "success": "Password changed successfully ✅",
+            "errors": {
+                "passwordMismatch": "New passwords do not match.",
+                "changeFailed": "Error changing password."
+            }
+        },
+        "resetPassword": {
+            "title": "Reset Password",
+            "newPassword": "New Password",
+            "confirmPassword": "Confirm Password",
+            "submit": "Update Password",
+            "submitting": "Saving…",
+            "validating": "Validating link…",
+            "success": "Done! Your password has been updated.",
+            "errors": {
+                "invalidLink": "Invalid or expired link.",
+                "minLength": "Password must be at least 8 characters.",
+                "passwordMismatch": "Passwords do not match."
+            }
+        },
+        "logout": "Sign Out",
+        "sessionExpired": "Session expired. Please sign in again."
+    },
+    "dashboard": {
+        "title": "Dashboard",
+        "navigation": {
+            "home": "HOME",
+            "module_admin": "ADMINISTRATION",
+            "module_support": "SUPPORT",
+            "module_analytics": "ANALYTICS",
+            "module_kpis": "KPIS",
+            "module_sales": "SALES CENTER",
+            "module_ai": "AI ASSISTANT",
+            "user_mgmt": "USER",
+            "client_mgmt": "CLIENT",
+            "role_mgmt": "ROLE",
+            "configuration_mgmt": "CONFIGURATION",
+            "catalog_mgmt": "COMPONENT",
+            "support_mgmt": "SUPPORT",
+            "agents": "AGENTS",
+            "catalog_info_general": "GENERAL INFO",
+            "catalog_info_comercial": "COMMERCIAL INFO",
+            "catalog_info_contractual": "CONTRACTUAL INFO",
+            "catalog_components": "SERVICE COMPONENTS",
+            "catalog_docs": "DOCUMENTATION",
+            "general": "Dashboard",
+            "support": "Support",
+            "admin": "Admin Console",
+            "categories": "Manage Categories",
+            "clients": "Client Management",
+            "list_clients": "Client List",
+            "catalog": "Master Catalog",
+            "services_contracted": "Contracted Services",
+            "chatbot": "AI Assistant",
+            "kpis": "KPIs",
+            "kpi_dashboard": "Goal Dashboard",
+            "kpi_config": "KPIs",
+            "kpi_management": "KPI Management",
+            "analytics": "Analytics",
+            "role_components": "Roles & Components",
+            "admin_overview": "Overview",
+            "agenda": "AGENDA",
+            "agenda_admin": "AGENDA",
+            "documentation": "DOCUMENTS",
+            "documentation_admin": "DOCUMENTS",
+            "chatbot_knowledge_admin": "KNOWLEDGE BASE"
+        },
+        "descriptions": {
+            "home": "Main control panel",
+            "module_admin": "Global administration",
+            "module_support": "Support and customer service",
+            "module_analytics": "Analytics",
+            "module_kpis": "KPIs tracking ",
+            "module_ai": "Artificial intelligence ",
+            "user_mgmt": "System user management",
+            "client_mgmt": "Client portfolio management",
+            "role_mgmt": "Roles and permissions management",
+            "configuration_mgmt": "Global branding and appearance configuration",
+            "catalog_mgmt": "Master catalog configuration",
+            "support_mgmt": "Support and categories configuration",
+            "agents": "Support agent management",
+            "catalog_info_general": "Step 1: General Information",
+            "catalog_info_comercial": "Step 2: Commercial Information",
+            "catalog_info_contractual": "Step 3: Contractual Information",
+            "catalog_components": "Unified service component management",
+            "catalog_docs": "Step 5: Documentation",
+            "general": "System overview",
+            "support": "Tickets and customer service",
+            "admin": "System management",
+            "categories": "Agents by category",
+            "clients": "Client registration and management",
+            "list_clients": "View all clients",
+            "catalog": "Option configurations",
+            "services_contracted": "Your contracted services and components",
+            "chatbot": "Intelligent chatbot",
+            "kpis": "Performance tracking",
+            "kpi_dashboard": "Results vs Goals",
+            "kpi_config": "Configure KPIs per client and quarter",
+            "kpi_catalog": "KPI definitions catalog",
+            "kpi_management": "Configure indicators",
+            "analytics": "Performance metrics",
+            "role_components": "Manage roles and component matrix",
+            "admin_overview": "Administration console overview",
+            "agenda": "Meeting agenda",
+            "agenda_admin": "Configure your availability",
+            "documentation_admin": "Document administration",
+            "chatbot_knowledge_admin": "Configure the chatbot knowledge base"
+        },
+        "header": {
+            "home": "Dashboard",
+            "module_ai": "AI Assistant",
+            "module_admin": "Administration",
+            "module_analytics": "Analytics",
+            "agenda": "Agenda",
+            "documentation": "Documents",
+            "module_kpis": "KPIs",
+            "module_sales": "Sales Center",
+            "module_support": "Support Center",
+            "support": "Support Center",
+            "admin": "Admin Console",
+            "categories": "Manage Categories",
+            "clients": "Client Management",
+            "client_mgmt": "Client Management",
+            "user_mgmt": "User Management",
+            "role_mgmt": "Role Management",
+            "documentation_admin": "Documents",
+            "configuration_mgmt": "Configuration",
+            "chatbot_knowledge_admin": "Knowledge Base",
+            "agenda_admin": "Agenda Configuration",
+            "kpi_config": "KPI Configuration",
+            "catalog_mgmt": "Master Catalog",
+            "catalog_info_general": "General Info",
+            "catalog_info_comercial": "Commercial Info",
+            "catalog_info_contractual": "Contractual Info",
+            "catalog_components": "Service Components",
+            "catalog_docs": "Documentation",
+            "catalog": "Master Catalog",
+            "chatbot": "AI Assistant",
+            "services_contracted": "Contracted Services",
+            "agenda_booking": "Schedule Meeting",
+            "profile": "Profile Configuration",
+            "change_password": "Change Password",
+            "settings": "KPI Internal Settings",
+            "system_messages": "System Messages",
+            "general": "Dashboard",
+            "kpis": "Performance Metrics (KPIs)"
+        },
+        "home": {
+            "welcome": "Welcome to Growth Hub",
+            "subtitle": "Business management and digital growth hub.",
+            "support_title": "Support Center",
+            "support_desc": "Manage your tickets, request help, and check the status of your technical requirements.",
+            "clients_title": "Client Management",
+            "clients_desc": "Manage the client portfolio, view detailed profiles, and organize work teams.",
+            "admin_title": "Admin Console",
+            "admin_desc": "Global system configuration, role management, and activity auditing.",
+            "go_to": "Go now",
+            "banner_title": "Boost your digital presence",
+            "banner_desc": "We are here to help you scale your business with cutting-edge technology and design. If you have any questions about using the platform, contact your account director.",
+            "banner_button": "Visit Growth Hub",
+            "active_tickets": "Active Tickets",
+            "budget_title": "Budget",
+            "total": "Total",
+            "remaining": "Available Balance",
+            "investment_available": "Available Investment",
+            "upcoming_events": "Upcoming AgentAI Events",
+            "kpis_visualization": "KPI Visualization",
+            "no_events": "No scheduled events.",
+            "view_all": "View all",
+            "investment_title": "Ad Budget",
+            "investment_plan": "Total Investment",
+            "dev_modules_title": "New modules in development",
+            "coming_soon": "Coming Soon",
+            "chatbot_desc": "Intelligent assistant developed to resolve your doubts and frequently asked questions about our services immediately.",
+            "kpis_desc": "Results dashboard integrating Google Ads, Meta, and GA4 for strategic goal tracking.",
+            "analytics_desc": "Interactive panels to explore user behavior and detailed channel conversions.",
+            "scaling_tech": "Scaling with Technology",
+            "live_monitor": "Live",
+            "key_info": "Key Information",
+            "conversions": "Conversions",
+            "performance": "Performance",
+            "news": "Latest Updates",
+            "modules_on_way": "New modules on the way",
+            "global_ads_budget": "Ad Budget",
+            "view_global": "Overview",
+            "select_company": "Select Company",
+            "change_company": "Change Company",
+            "click_to_change": "Click to change",
+            "click_for_list": "Click for list",
+            "select_company_to_manage": "Select the company to manage",
+            "select_company_desc": "Choose a company to manage its budget, brief, and results.",
+            "managing_company_desc": "You are managing the budget and results for this company.",
+            "select_another_company": "Do you want to manage another company?",
+            "view_chart": "View Chart",
+            "view_channels": "View Channels",
+            "view_companies": "View Companies",
+            "segregation": "Breakdown",
+            "segregation_of": "Breakdown of",
+            "segregation_global": "Global",
+            "no_segregation": "No breakdown defined",
+            "clear_filter": "Clear filter",
+            "select_company_title": "Select Company",
+            "inspect_budget": "Inspect specific budget",
+            "search_company": "Search company...",
+            "balance": "Balance",
+            "no_companies_found": "No companies found",
+            "companies_budget": "Budget by Company",
+            "assigned": "Assigned",
+            "spent_label": "Spent",
+            "expand_breakdown": "View breakdown",
+            "collapse_breakdown": "Hide",
+            "no_budget_assigned": "No budget",
+            "active_company": "Active Company",
+            "active_company_hint": "Summary of all companies",
+            "available_global": "Available / Global",
+            "sales_title": "Sales Center",
+            "sales_desc": "Complete management of the sales cycle, opportunities, and business closing."
+        },
+        "brief": {
+            "title": "Brand Brief",
+            "subtitle": "Complete your brand information to get started",
+            "notification_admin": "This company has not completed its Brand Brief yet. Click here to complete it.",
+            "ltv_estimated": "Estimated LTV",
+            "ltv_config": "LTV Configuration",
+            "years": "years",
+            "viewing": "Viewing saved information",
+            "notification": "You haven't completed your Brand Brief yet! Click here to start.",
+            "mandatory_info": "Mandatory Information",
+            "desirable_info": "Desirable Information",
+            "required_fields": "* Required fields",
+            "fields": {
+                "company_description": "Company description",
+                "company_description_sub": "Summarize the company at the start of the brief in a maximum of 500 words",
+                "portfolio": "General portfolio of products and/or services of the brand",
+                "portfolio_sub": "General description and brand personality",
+                "average_ticket": "Average Ticket",
+                "average_ticket_sub": "Average by dividing the last 100 invoices",
+                "currency": "Currency type",
+                "purchase_recurrence": "Recurrence",
+                "purchase_recurrence_sub": "How many purchases per year (approx.)",
+                "customer_duration": "Customer Duration (years)",
+                "customer_duration_sub": "Average duration in years",
+                "gmail_account": "Gmail account for Google services",
+                "gmail_account_sub": "For all Google services we require a gmail account that we can share",
+                "price_analysis": "Price analysis relative to competition",
+                "price_analysis_sub": "If you have it, you can share it here",
+                "commercial_process": "Does my company have a structured commercial process?",
+                "commercial_process_sub": "Include a description and the name of the implemented CRM",
+                "communication_tone": "How do I talk to my current clients?",
+                "communication_tone_sub": "Communication tone",
+                "web_strategy": "Web portal strategy",
+                "web_strategy_sub": "My website mainly seeks (multiple selection / order)",
+                "social_networks": "Which social networks do you manage?",
+                "social_networks_sub": "Multiple selection",
+                "has_database": "Do you have customer databases?",
+                "has_database_sub": "Yes/No and how many leads",
+                "has_database_count": "How many leads or contacts does the database have?",
+                "competitors": "Name of main competitors",
+                "competitors_sub": "Up to 4 competitors",
+                "coverage": "What coverage does the brand have?",
+                "coverage_place": "Coverage location",
+                "has_database_count_placeholder": "Ex: 5000"
+            },
+            "validation": {
+                "gmail_error": "Must be @gmail.com",
+                "company_description_words": "{count}/{limit} words"
+            },
+            "actions": {
+                "cancel": "Cancel",
+                "submit": "Submit Brief",
+                "submitting": "Sending...",
+                "success": "Brief saved successfully!",
+                "error": "Error saving the brief",
+                "complete": "Complete Brief",
+                "view": "My Brief"
+            },
+            "options": {
+                "webStrategy": {
+                    "vender": "Sell",
+                    "informar": "Inform",
+                    "google": "Rank on Google",
+                    "diseno": "Showcase brand (design)",
+                    "otro": "Other"
+                },
+                "database": {
+                    "si": "Yes",
+                    "no": "No"
+                },
+                "coverage": {
+                    "local": "Local",
+                    "nacional": "National",
+                    "mundial": "Worldwide"
+                }
+            }
+        },
+        "sales": {
+            "title": "Sales Registration",
+            "subtitle": "Report your results from the previous month",
+            "leadsLabel": "Effective Leads (Previous Month)",
+            "leadsPlaceholder": "Ex: 45",
+            "leadsHelp": "Effective leads are those with whom effective contact was achieved and who meet the basic commercial qualification criteria.",
+            "salesLabel": "Number of Closures (Previous Month)",
+            "salesPlaceholder": "Ex: 12",
+            "salesHelp": "Sales or business closed from effective leads from digital channels, regardless of whether they are from other different months.",
+            "saveButton": "Save Report",
+            "savingButton": "Saving...",
+            "selectMonth": "Reporting period",
+            "fields": {
+                "year": "Year"
+            },
+            "messages": {
+                "success": "Sales report saved successfully",
+                "error": "Error saving the report"
+            }
+        },
+        "agenda": {
+            "title": "Upcoming Meeting",
+            "event": "Event",
+            "viewAgenda": "View Agenda",
+            "noMeetings": "You have no scheduled meetings",
+            "bookMeeting": "Schedule Meeting",
+            "months": {
+                "0": "JAN",
+                "1": "FEB",
+                "2": "MAR",
+                "3": "APR",
+                "4": "MAY",
+                "5": "JUN",
+                "6": "JUL",
+                "7": "AUG",
+                "8": "SEP",
+                "9": "OCT",
+                "10": "NOV",
+                "11": "DEC"
+            }
+        },
+        "user": {
+            "name": "User",
+            "changePassword": "Change Password",
+            "logout": "Sign Out"
+        },
+        "profile": {
+            "title": "Profile Configuration",
+            "subtitle": "Manage your personal information, profile photo, and account details.",
+            "loading": "Loading profile...",
+            "notFound": "Profile not found",
+            "loadError": "Could not load profile",
+            "personalInfo": {
+                "title": "Personal Information",
+                "description": "Update your photo and personal details",
+                "fullName": "Full Name",
+                "phone": "Phone",
+                "language": "Platform Language",
+                "languageHelp": "Determines the default language when logging in.",
+                "languageOptions": {
+                    "select": "Select language",
+                    "es": "Spanish (Default)",
+                    "en": "English"
+                },
+                "uploadPhoto": "Upload Photo",
+                "save": "Save Changes",
+                "saving": "Saving...",
+                "imageReady": "Image ready. Click \"Save Changes\" to confirm.",
+                "uploadError": "Error uploading image. Check your connection.",
+                "updateSuccess": "Profile updated successfully",
+                "updateError": "Could not save changes",
+                "languageUpdated": "Language updated. Reloading..."
+            },
+            "accountInfo": {
+                "title": "Account Information",
+                "description": "Non-editable administrative data",
+                "email": "Email Address",
+                "emailHelp": "Contact administrator to change your email.",
+                "company": "Company / Agency",
+                "client": "Client",
+                "rolesTitle": "Assigned Roles and Permissions",
+                "noRoles": "No roles assigned"
+            }
+        },
+        "roles": {
+            "administrator": "Administrator",
+            "agent": "Agent",
+            "client": "Client"
+        },
+        "notifications": {
+            "inProgress": "Notifications module: Implementation in progress"
+        },
+        "loading": "Loading session...",
+        "under_construction": {
+            "title": "Module under Implementation",
+            "description": "We are working hard to bring you this new functionality. Very soon you will be able to boost your business with state-of-the-art tools.",
+            "launch_soon": "Launching Soon"
+        }
+    },
+    "support": {
+        "title": "Service Requests",
+        "description": "Manage, prioritize and track each ticket in one place",
+        "newTicket": "New Request",
+        "breadcrumb": {
+            "dashboard": "Dashboard",
+            "support": "Support"
+        },
+        "shortcuts": {
+            "title": "Quick Shortcuts",
+            "clear": "Clear shortcut"
+        },
+        "kpis": {
+            "activeTickets": "ACTIVE TICKETS",
+            "inProgress": "IN PROGRESS",
+            "breached": "OVERDUE",
+            "actionRequired": "REQUIRE ACTION"
+        },
+        "filters": {
+            "search": "Search tickets...",
+            "condition": "Filter Condition",
+            "status": "Filter Status",
+            "company": "Filter Company",
+            "agent": "Filter Agent",
+            "allCompanies": "— All companies —",
+            "allAgents": "— All agents —",
+            "clearFilters": "Clear filters",
+            "active": "ACTIVE",
+            "inactive": "INACTIVE",
+            "removeCondition": "Remove condition",
+            "removeStatus": "Remove status",
+            "noStatesAvailable": "No states available"
+        },
+        "activeFilters": {
+            "label": "Active filters:",
+            "shortcut": "Shortcut",
+            "condition": "Condition",
+            "status": "Status",
+            "company": "Company",
+            "agent": "Agent",
+            "search": "Search"
+        },
+        "table": {
+            "ticket": "Ticket",
+            "status": "STATUS",
+            "category": "Category",
+            "subcategory": "Subcategory",
+            "company": "Company",
+            "assignedTo": "Assigned To",
+            "createdAt": "CREATED AT",
+            "resolutionDate": "RESOLUTION DATE",
+            "noTickets": "No tickets found",
+            "noResults": "No results to display",
+            "daysRemaining": "{days} days remaining",
+            "twoDaysRemaining": "2 days remaining",
+            "oneDayRemaining": "1 day to resolve",
+            "lastDay": "Last day to resolve",
+            "daysOverdue": "{days} days overdue",
+            "overdueBadge": "OVERDUE",
+            "statusValues": {
+                "ABIERTO": "OPEN",
+                "EN PROGRESO": "IN PROGRESS",
+                "ESPERA AGENTE": "WAITING FOR AGENT",
+                "ESPERA CLIENTE": "WAITING FOR CLIENT",
+                "SOLUCIONADO": "SOLVED",
+                "APROBADO CLIENTE": "APPROVED BY CLIENT",
+                "CERRADO": "CLOSED"
+            }
+        },
+        "messages": {
+            "sessionExpired": "Session expired. Please sign in again.",
+            "loadingError": "Error loading data.",
+            "clickToFilter": "Click to filter",
+            "active": "ACTIVE",
+            "cardTooltip": "Click to filter. Shortcuts: 1-4, Esc to clear.",
+            "searchLabel": "Search"
+        },
+        "modal": {
+            "title": "Create New Service Request"
+        }
+    },
+    "ticketModal": {
+        "title": "Create New Request",
+        "subtitle": "Complete the fields to create a new request",
+        "fields": {
+            "title": "Ticket Subject",
+            "titlePlaceholder": "Example: SEO Audit for website",
+            "category": "Component",
+            "categoryPlaceholder": "Select a component",
+            "subcategory": "Subcategory",
+            "subcategoryPlaceholder": "Select a subcategory",
+            "priority": "Priority",
+            "priorityPlaceholder": "Select a priority",
+            "viewDescription": "View description",
+            "description": "Description",
+            "descriptionPlaceholder": "Describe the details of the service or requirement...",
+            "attachments": "Attach files (optional)",
+            "selectFiles": "Select files",
+            "fileTypes": "PDF, images, Word, Excel",
+            "filesCount": "Files ({count})",
+            "assignedAgent": "Assigned Agent",
+            "suggestedDate": "Suggested Date",
+            "assignAgent": "Assign Agent",
+            "selectAgent": "Select an agent",
+            "resolutionDate": "Resolution Date",
+            "company": "Company / Client"
+        },
+        "buttons": {
+            "cancel": "Cancel",
+            "create": "Create Ticket"
+        },
+        "validation": {
+            "titleRequired": "Title is required",
+            "descriptionRequired": "Description is required",
+            "categoryRequired": "Component is required",
+            "subcategoryRequired": "Subcategory is required",
+            "priorityRequired": "Priority is required",
+            "adminFieldsRequired": "Agent and resolution date fields are required for administrators"
+        },
+        "messages": {
+            "success": "Ticket created successfully",
+            "error": "Could not create ticket",
+            "loadCategoriesError": "Could not load components",
+            "loadAgentsError": "Could not load agents",
+            "loadSubcategoriesError": "Could not load subcategories",
+            "loadPrioritiesError": "Could not load priorities",
+            "loadCompaniesError": "Could not load companies"
+        },
+        "priorityModal": {
+            "title": "Priority Descriptions",
+            "low": {
+                "label": "Low:",
+                "text": "It is an ordinary requirement of low urgency. It is not crucial for the operation of the website or service. Tickets of this priority will always be attended to within a prudent waiting time taking into account the workflow."
+            },
+            "medium": {
+                "label": "Medium:",
+                "text": "The ticket with this priority level has a higher urgency than low, but remains inconsequential to the critical operation of the web. In addition, it is characterized by having a moderate time to be resolved."
+            },
+            "high": {
+                "label": "High:",
+                "text": "High priority is understood as a requirement that is very important or vital for the operation of the portal, or development of technology referred to. In addition, those tickets with a very short time to be resolved will enter this level."
+            },
+            "critical": {
+                "label": "Critical:",
+                "text": "Critical priority will be exclusively that which determines an immediate need for attention in a service that presents an error or inadequate operation that violates the client's own business exercise. That is, only what means a total or partial closure of the web portal or a major error that hinders normal work is critical."
+            },
+            "footer": "Both in High and Critical priority, the client must commit to being available easily, immediately and constantly to attend the requirement, otherwise it will be necessary to lower the priority.",
+            "close": "Close"
+        },
+        "categories": {
+            "developer": "Developer",
+            "newRequirements": "New Requirements",
+            "errors": "Errors"
+        }
+    },
+    "userModal": {
+        "title": "Create New User",
+        "subtitle": "Add a new user account to the system",
+        "fields": {
+            "fullName": "Full Name",
+            "fullNamePlaceholder": "e.g., John Smith",
+            "email": "Email Address",
+            "emailPlaceholder": "e.g., john.smith@company.com",
+            "password": "Password",
+            "passwordPlaceholder": "Minimum 8 characters",
+            "passwordHint": "Password should be at least 8 characters long",
+            "role": "User Role",
+            "company": "Company",
+            "companyPlaceholder": "e.g., TechCorp (optional)",
+            "companyHint": "Leave empty to use your company"
+        },
+        "roles": {
+            "adminRoles": "Admin Roles",
+            "superAdmin": "Super Admin",
+            "agencyAdmin": "Agency Admin",
+            "companyAdmin": "Company Admin",
+            "managerRoles": "Manager Roles",
+            "salesManager": "Sales Manager",
+            "supportManager": "Support Manager",
+            "marketingManager": "Marketing Manager",
+            "managerLegacy": "Manager (Legacy)",
+            "staffRoles": "Staff Roles",
+            "salesRep": "Sales Representative",
+            "supportAgent": "Support Agent",
+            "otherRoles": "Other Roles",
+            "customer": "Customer",
+            "viewer": "Viewer",
+            "userLegacy": "User (Legacy)"
+        },
+        "permissions": {
+            "title": "Role Permissions",
+            "admin": "Admin roles can manage users and settings",
+            "manager": "Manager roles can oversee their department",
+            "staff": "Staff roles can handle their assigned tasks",
+            "viewerCustomer": "Viewer/Customer have read-only access"
+        },
+        "buttons": {
+            "cancel": "Cancel",
+            "create": "Create User"
+        },
+        "validation": {
+            "nameRequired": "Name is required",
+            "nameTooLong": "Name is too long",
+            "invalidEmail": "Invalid email address",
+            "passwordMinLength": "Password must be at least 8 characters"
+        },
+        "messages": {
+            "success": "User created successfully!",
+            "error": "Failed to create user"
+        }
+    },
+    "ticketEditModal": {
+        "fields": {
+            "title": "Title",
+            "category": "Component",
+            "selectCategory": "Select component",
+            "subcategory": "Subcategory",
+            "selectSubcategory": "Select subcategory",
+            "priority": "Priority",
+            "selectPriority": "Select priority",
+            "slaDate": "Resolution date (SLA)",
+            "assignAgent": "Manually assign to an agent",
+            "selectAgent": "Select agent",
+            "description": "Description",
+            "attachments": "Attach files (optional)",
+            "clickToAttach": "Click to attach files",
+            "fileTypes": "PDF, images, Word, Excel (you can upload multiple)",
+            "attachedFiles": "Attached files ({count})",
+            "remove": "Remove"
+        },
+        "buttons": {
+            "cancel": "Cancel",
+            "save": "Save Changes"
+        },
+        "messages": {
+            "success": "Ticket updated successfully",
+            "error": "Could not update ticket",
+            "loadCategoriesError": "Error loading components",
+            "loadSubcategoriesError": "Error loading subcategories",
+            "loadPrioritiesError": "Error loading priorities",
+            "loadAgentsError": "Error loading agents",
+            "loadUserError": "Error loading user"
+        }
+    },
+    "dealModal": {
+        "subtitle": "Fill in the details below",
+        "fields": {
+            "dealTitle": "Deal Title",
+            "companyName": "Company Name",
+            "contactName": "Contact Name",
+            "contactEmail": "Contact Email",
+            "dealValue": "Deal Value ($)",
+            "stage": "Stage",
+            "probability": "Probability (%)",
+            "expectedCloseDate": "Expected Close Date",
+            "description": "Description"
+        },
+        "placeholders": {
+            "dealTitle": "e.g., Enterprise CRM Solution",
+            "companyName": "e.g., TechCorp Solutions",
+            "contactName": "e.g., John Smith",
+            "contactEmail": "e.g., john@techcorp.com",
+            "description": "Deal description and notes..."
+        },
+        "stages": {
+            "lead": "Lead",
+            "qualified": "Qualified",
+            "proposal": "Proposal",
+            "negotiation": "Negotiation",
+            "won": "Won",
+            "lost": "Lost"
+        },
+        "buttons": {
+            "cancel": "Cancel",
+            "create": "Create Deal",
+            "update": "Update Deal"
+        },
+        "messages": {
+            "createSuccess": "Deal created successfully!",
+            "updateSuccess": "Deal updated successfully!",
+            "createError": "Failed to create deal",
+            "updateError": "Failed to update deal"
+        },
+        "validation": {
+            "titleRequired": "Title is required",
+            "titleTooLong": "Title is too long",
+            "companyRequired": "Company name is required",
+            "companyTooLong": "Company name is too long",
+            "invalidEmail": "Invalid email",
+            "valuePositive": "Value must be positive",
+            "probabilityMin": "Probability must be at least 0",
+            "probabilityMax": "Probability cannot exceed 100"
+        }
+    },
+    "adminPage": {
+        "title": "Administration Panel",
+        "subtitle": "Manage users, configure settings and customize the platform.",
+        "adminAccess": "Administrative Access",
+        "userManagement": {
+            "title": "User Management",
+            "subtitle": "Create, edit and manage user accounts.",
+            "createButton": "Create user",
+            "searchPlaceholder": "Search users by name or email..."
+        },
+        "table": {
+            "name": "Name",
+            "email": "Email",
+            "company": "Company",
+            "role": "Role",
+            "status": "Status",
+            "actions": "Actions"
+        },
+        "roles": {
+            "agent": "Agent",
+            "administrator": "Administrator",
+            "client": "Client"
+        },
+        "status": {
+            "active": "Active",
+            "inactive": "Inactive"
+        },
+        "createModal": {
+            "title": "Create new user",
+            "name": "Name",
+            "namePlaceholder": "Enter name",
+            "email": "Email",
+            "emailPlaceholder": "email@company.com",
+            "role": "Role",
+            "company": "Company",
+            "selectCompany": "Select a company",
+            "createNewCompany": "➕ Create new company",
+            "newCompanyName": "New company name",
+            "newCompanyPlaceholder": "Name of the new company",
+            "cancel": "Cancel",
+            "create": "Create"
+        },
+        "editModal": {
+            "title": "Edit user",
+            "name": "Name",
+            "email": "Email",
+            "role": "Role",
+            "company": "Company",
+            "selectCompany": "Select a company",
+            "status": "Status",
+            "cancel": "Cancel",
+            "save": "Save changes",
+            "saving": "Saving..."
+        },
+        "connections": {
+            "title": "Connections",
+            "subtitle": "Manage your third-party integrations and master accounts.",
+            "googleTitle": "Google Integration",
+            "metaTitle": "Meta Integration",
+            "connected": "Connected",
+            "notConnected": "Not Connected",
+            "connectButton": "Connect",
+            "lastUpdated": "Last updated",
+            "expires": "Expires"
+        },
+        "companies": {
+            "title": "Companies",
+            "subtitle": "Manage companies and their analytics connections.",
+            "createButton": "New Company",
+            "editModal": {
+                "title": "Edit Company",
+                "analyticsSection": "Analytics & Connections",
+                "ga4Label": "GA4 Property ID",
+                "ga4Placeholder": "e.g., 123456789",
+                "gscLabel": "Search Console Domain",
+                "gscPlaceholder": "e.g., sc-domain:client.com",
+                "adsLabel": "Google Ads ID",
+                "adsPlaceholder": "e.g., 123-456-7890",
+                "metaLabel": "Meta Ad Account ID",
+                "metaPlaceholder": "e.g., act_1234567890123",
+                "cancel": "Cancel",
+                "save": "Save Changes",
+                "saving": "Saving..."
+            }
+        },
+        "messages": {
+            "deleteConfirm": "Are you sure you want to delete this user?",
+            "deleteSuccess": "User deleted successfully.",
+            "deleteError": "Error deleting user.",
+            "loadError": "Error loading data.",
+            "loadCompaniesError": "Error loading companies",
+            "createSuccess": "User created successfully. Email sent with password.",
+            "createError": "Could not create user.",
+            "createFieldsRequired": "Complete all required fields.",
+            "updateSuccess": "User updated successfully.",
+            "updateError": "Could not update user.",
+            "saveError": "Error saving changes."
+        }
+    },
+    "analytics": {
+        "title": "Analytics & Performance",
+        "subtitle": "Monitor your web and marketing performance.",
+        "selectClient": "Select a client...",
+        "selectClientPrompt": "Select a client to view their analytics",
+        "noConfigTitle": "Pending Configuration",
+        "noConfigMessage": "Your account does not have analytics platforms configured yet. Contact your account manager to activate this feature.",
+        "comingSoonDescription": "We are working on new features to improve your experience.",
+        "reputation": {
+            "title": "Reputation Management",
+            "totalReviews": "Total Reviews",
+            "averageRating": "Average Rating",
+            "latestReviews": "Latest Reviews",
+            "noReviews": "No reviews found yet.",
+            "sources": {
+                "google": "Google Business",
+                "facebook": "Facebook Page"
+            }
+        },
+        "overview": {
+            "cachedAnalysis": "AI Cached Analysis",
+            "generatedOn": "Generated on",
+            "regenerate": "Regenerate analysis",
+            "highlights": "Highlights",
+            "attentionRequired": "Attention Required",
+            "critical": "CRITICAL",
+            "strategicRecommendations": "Strategic Recommendations",
+            "executiveSummary": "Executive Summary",
+            "noDataAvailable": "No data available for analysis.",
+            "noAlerts": "No critical alerts at this time.",
+            "analyzing": "Analyzing data...",
+            "processingMetrics": "Processing metrics..."
+        },
+        "tabs": {
+            "overview": "Overview",
+            "web": "Web",
+            "seo": "SEO",
+            "ads": "Paid Media",
+            "social": "Facebook/Instagram",
+            "meta_ads": "Meta Ads",
+            "google_ads": "Google Ads",
+            "tiktok_ads": "TikTok Ads",
+            "linkedin_ads": "LinkedIn Ads",
+            "reputation": "Reputation",
+            "linkedin": "LinkedIn",
+            "tiktok": "TikTok",
+            "youtube": "YouTube",
+            "ecommerce": "E-commerce"
+        },
+        "dateRange": {
+            "label": "Date Range",
+            "last30Days": "Last 30 Days",
+            "last7Days": "Last 7 Days",
+            "lastMonth": "Previous Month",
+            "last90Days": "Last 90 Days",
+            "thisMonth": "This Month"
+        },
+        "emptyState": {
+            "title": "No data connected yet",
+            "description": "Please contact your account manager to connect your data sources."
+        },
+        "web": {
+            "kpi": {
+                "users": "Total Users",
+                "sessions": "Sessions",
+                "pageviews": "Page Views",
+                "bounceRate": "Bounce Rate",
+                "totalUsers": "Total users",
+                "activeUsers": "Active users",
+                "newUsers": "New users"
+            },
+            "chart": {
+                "title": "Traffic Overview",
+                "description": "Users and Sessions over time"
+            },
+            "errors": {
+                "notConfigured": {
+                    "title": "GA4 Not Connected",
+                    "description": "Please ask your administrator to configure the GA4 Property ID for your company."
+                },
+                "generic": "Error"
+            },
+            "events": {
+                "title": "Events",
+                "eventCount": "Event count",
+                "eventName": "Event name"
+            },
+            "engagement": {
+                "title": "Engagement",
+                "pageTitle": "Page title"
+            },
+            "acquisition": {
+                "title": "Acquisition",
+                "totalUsers": "Total users",
+                "sessionSource": "Session source"
+            },
+            "funnel": {
+                "title": "Funnel"
+            },
+            "performance": {
+                "title": "Performance over time"
+            },
+            "searchEngines": {
+                "title": "Top search engines"
+            },
+            "aiEngines": {
+                "title": "Top AI search engines"
+            },
+            "aiPerformance": {
+                "title": "AI Performance over time"
+            },
+            "contentPerformance": {
+                "title": "Content performance",
+                "pageTitle": "Page title",
+                "fullUrl": "Full page URL",
+                "engagedSessions": "Engaged sessions",
+                "engagementRate": "Engagement rate"
+            },
+            "demographics": {
+                "gender": "Gender",
+                "age": "Age"
+            },
+            "geography": {
+                "title": "Geography"
+            },
+            "acquisitionFlow": {
+                "title": "User acquisition flow"
+            }
+        },
+        "seo": {
+            "kpi": {
+                "clicks": "Organic Clicks",
+                "impressions": "Impressions",
+                "ctr": "CTR",
+                "queries": "Keywords",
+                "position": "Avg Position"
+            },
+            "chart": {
+                "title": "Search Performance",
+                "description": "Clicks and Impressions over time",
+                "monthly": {
+                    "title": "Performance Last 16 Months",
+                    "description": "Monthly clicks and impressions trend"
+                },
+                "legend": {
+                    "clicks": "Clicks",
+                    "impressions": "Impressions"
+                }
+            },
+            "errors": {
+                "notConfigured": {
+                    "title": "GSC Not Connected",
+                    "description": "Please ask your administrator to configure the GSC Domain for your company."
+                },
+                "generic": "Error"
+            },
+            "tables": {
+                "queryPerformance": {
+                    "title": "Query Performance",
+                    "columns": {
+                        "query": "Query",
+                        "clicks": "Clicks",
+                        "impressions": "Impressions",
+                        "position": "Avg. Position"
+                    }
+                },
+                "pagePerformance": {
+                    "title": "Landing Page Performance",
+                    "columns": {
+                        "page": "Landing Page",
+                        "clicks": "Clicks",
+                        "impressions": "Impressions",
+                        "position": "Avg. Position"
+                    }
+                }
+            },
+            "device": {
+                "title": "Device Distribution (last 6 months)"
+            },
+            "countries": {
+                "title": "Top Countries",
+                "columns": {
+                    "country": "Country",
+                    "clicks": "Clicks"
+                }
+            },
+            "yearOverYear": {
+                "vsLastYear": "vs last year",
+                "title": "Year over Year Comparison",
+                "description": "Compare current performance with same period last year.",
+                "clicks": "Clicks",
+                "chartTitle": "Daily Trend (Current vs Last Year)",
+                "day": "Day"
+            },
+            "devices": {
+                "device": "Device",
+                "distribution": "Distribution",
+                "lastMonth": "Last month",
+                "desktop": "Desktop",
+                "mobile": "Mobile",
+                "tablet": "Tablet"
+            }
+        },
+        "ads": {
+            "totalSpend": "Total Spend",
+            "impressions": "Impressions",
+            "clicks": "Clicks",
+            "ctr": "CTR",
+            "cpc": "CPC",
+            "reach": "Reach",
+            "performanceOverTime": "Performance Over Time",
+            "topCampaigns": "Top Campaigns",
+            "configureAd": "Configure your ad accounts",
+            "noData": "No ads data available.",
+            "active": "Active",
+            "inactive": "Inactive",
+            "table": {
+                "status": "Status",
+                "campaign": "Campaign",
+                "spend": "Spend",
+                "results": "Results",
+                "clicks": "Clicks",
+                "linkCtr": "Link CTR",
+                "roas": "ROAS"
+            }
+        },
+        "social": {
+            "followers": "Followers",
+            "kpi": {
+                "engagement": "Engagement",
+                "engagementRate": "Engagement Rate",
+                "avgDailyReach": "Avg. Daily Reach",
+                "postsPerWeek": "Posts per week",
+                "reach": "Reach",
+                "avgPerPost": "Avg. per post",
+                "impressions": "Impressions",
+                "avgWatchTime": "Avg. Watch Time",
+                "totalWatchTime": "Total Watch Time"
+            },
+            "chart": {
+                "title": "Daily Reach (Facebook)",
+                "titleIg": "Daily Reach (Instagram)",
+                "description": "Organic vs Paid Reach Evolution",
+                "dailyReach": "Daily Reach Evolution",
+                "engagementFb": "Engagement per Post (FB)",
+                "engagementIg": "Engagement per Post (IG)",
+                "engagementSubtitle": "Likes and comments on last 10 posts"
+            },
+            "topPosts": {
+                "titleFb": "Top Content (Facebook)",
+                "titleIg": "Top Content (Instagram)",
+                "noCaption": "No caption"
+            },
+            "demographics": {
+                "titleFb": "Audience Demographics (Facebook)",
+                "titleIg": "Audience Demographics (Instagram)",
+                "subtitleFb": "{count} total followers",
+                "subtitleIg": "{count} total followers",
+                "noDataNote": "Note: Some demographic data may be limited.",
+                "cities": "Top Cities",
+                "countries": "Top Countries",
+                "female": "Female",
+                "male": "Male"
+            },
+            "selectClient": {
+                "title": "Select a Client",
+                "description": "Select a client to view metrics."
+            },
+            "errors": {
+                "notConfigured": {
+                    "title": "Not Configured",
+                    "description": "This client has no connected social accounts."
+                },
+                "generic": "Error loading data"
+            },
+            "postModal": {
+                "ageGender": "Age/Gender Distribution",
+                "generalInfo": "General Information",
+                "views": "Views",
+                "interactions": "Interactions",
+                "description": "Description"
+            }
+        }
+    },
+    "categoriesPage": {
+        "title": "Manage Categories",
+        "subtitle": "Create, edit or delete categories, assign agents and define active priorities.",
+        "createButton": "Create category",
+        "loading": "Loading categories...",
+        "cardTitle": "Category List",
+        "searchPlaceholder": "Search categories...",
+        "table": {
+            "category": "Category",
+            "subcategory": "Subcategory",
+            "activePriorities": "Active priorities",
+            "responsibleAgents": "Responsible agents",
+            "actions": "Actions",
+            "noPriorities": "No priorities",
+            "notAssigned": "Not assigned"
+        },
+        "modal": {
+            "createTitle": "Create Category",
+            "editTitle": "Edit Category",
+            "category": "Category",
+            "categoryPlaceholder": "Select or type category...",
+            "subcategory": "Subcategory",
+            "subcategoryPlaceholder": "Select or type subcategory...",
+            "activePriorities": "Active priorities",
+            "responsibleAgents": "Responsible agents",
+            "cancel": "Cancel",
+            "save": "Save"
+        },
+        "messages": {
+            "loadError": "Error loading data.",
+            "loadCategoriesError": "Error loading categories.",
+            "createSuccess": "Category created",
+            "updateSuccess": "Category updated",
+            "saveError": "Error saving category.",
+            "deleteConfirm": "Delete this category?",
+            "deleteSuccess": "Category deleted.",
+            "deleteError": "Error deleting category."
+        }
+    },
+    "clientsPage": {
+        "title": "Client Management",
+        "configureMessages": "Configure Messages",
+        "newClientButton": "New Client",
+        "searchPlaceholder": "Search client...",
+        "table": {
+            "brand": "Brand",
+            "reasonSocial": "Legal Name",
+            "planType": "Plan Type",
+            "accountDirector": "Account Director",
+            "joinDate": "Join Date",
+            "mainContact": "Main Contact",
+            "sector": "Sector",
+            "potential": "Tier / Potential",
+            "location": "Location",
+            "budget": "Ads Budget",
+            "monthlyAmount": "Monthly Amount",
+            "monthlyAdsBudget": "Ads Budget",
+            "execution": "Execution",
+            "access": "Access",
+            "actions": "Actions"
+        },
+        "totalMonthlyAmount": "Total Monthly Amount",
+        "totalClients": "Total Clients",
+        "active": "Active",
+        "statuses": {
+            "entered": "Entered",
+            "noUsers": "No users",
+            "notEntered": "Not entered",
+            "pendingFirstAccess": "Pending first access",
+            "noLogin": "No login"
+        },
+        "tooltips": {
+            "resendWelcome": "Resend welcome",
+            "resendAccessInvite": "Resend access invitation",
+            "deactivateClient": "Deactivate client",
+            "activateClient": "Activate client",
+            "deleteClient": "Delete client"
+        },
+        "toasts": {
+            "resendingInvitation": "Resending invitation...",
+            "resendInvitationFailed": "Could not resend invitation",
+            "resendInvitationSuccess": "Invitation resent",
+            "resendInvitationError": "Error resending invitation"
+        },
+        "messages": {
+            "loadError": "Error loading clients."
+        }
+    },
+    "ticketDetailPage": {
+        "backButton": "Back",
+        "buttons": {
+            "approveTicket": "Approve Ticket",
+            "pendingApproval": "Pending approval",
+            "closeTicket": "Close Ticket",
+            "edit": "Edit",
+            "save": "Save",
+            "cancel": "Cancel",
+            "sendComment": "Send comment"
+        },
+        "fields": {
+            "title": "Title",
+            "company": "Company",
+            "status": "Status",
+            "category": "Category",
+            "selectCategory": "Select a category",
+            "subcategory": "Subcategory",
+            "selectSubcategory": "Select a subcategory",
+            "priority": "Priority",
+            "selectPriority": "Select a priority",
+            "assignedTo": "Assigned to",
+            "assignmentPending": "Assignment Pending",
+            "currentResolutionDate": "Current resolution date",
+            "notDefined": "Not defined",
+            "modifiedResolutionDate": "Modified resolution date",
+            "reassignTo": "Reassign to",
+            "notAssigned": "Not assigned",
+            "description": "Description",
+            "currentFiles": "Current files",
+            "noAttachments": "No attachments",
+            "attachFiles": "Attach files",
+            "clickToAttach": "Click to attach files",
+            "fileTypes": "PDF, images, Word, Excel (you can upload multiple)",
+            "newFiles": "New files ({count})",
+            "remove": "Remove",
+            "attachedFiles": "Attached files"
+        },
+        "statuses": {
+            "ABIERTO": "OPEN",
+            "EN PROGRESO": "IN PROGRESS",
+            "ESPERA AGENTE": "WAITING AGENT",
+            "ESPERA CLIENTE": "WAITING CLIENT",
+            "SOLUCIONADO": "RESOLVED",
+            "APROBADO CLIENTE": "CLIENT APPROVED",
+            "CERRADO": "CLOSED"
+        },
+        "comments": {
+            "title": "Comments ({count})",
+            "placeholder": "Write a comment...",
+            "sendButton": "Send comment"
+        },
+        "messages": {
+            "autoApproved": "Ticket automatically approved by client",
+            "loadError": "Could not load ticket data.",
+            "loadSubcategoriesError": "Error loading subcategories.",
+            "loadPrioritiesError": "Error loading priorities.",
+            "agentAssigned": "Agent automatically assigned: {name}",
+            "noAgentsAvailable": "No agents assigned to this category/subcategory",
+            "agentAssignError": "Error getting assigned agent",
+            "updateSuccess": "Ticket updated successfully.",
+            "updateError": "Could not save changes.",
+            "closeConfirm": "Close this ticket?",
+            "closeSuccess": "Ticket closed successfully",
+            "closeError": "Could not close ticket.",
+            "approveConfirm": "Approve this ticket as resolved?",
+            "approveSuccess": "Ticket approved successfully by client",
+            "approveError": "Could not approve ticket.",
+            "commentSuccess": "Comment sent successfully.",
+            "commentError": "Error sending comment."
+        }
+    },
+    "dataTable": {
+        "searchPlaceholder": "Search...",
+        "filters": "Filters",
+        "clearFilters": "Clear filters",
+        "rowsCount": "{filtered} of {total} rows",
+        "page": "Page",
+        "of": "of",
+        "first": "« First",
+        "previous": "‹ Previous",
+        "next": "Next ›",
+        "last": "Last »",
+        "perPage": "/ page"
+    },
+    "newClientPage": {
+        "backButton": "← Back to list",
+        "title": "Create New Client",
+        "subTitle": "Commercial Management System",
+        "stepOf": "Step {current} of {total}",
+        "loading": "Loading...",
+        "select": "Select...",
+        "yes": "Yes",
+        "no": "No",
+        "buttons": {
+            "back": "Back",
+            "next": "Next",
+            "finish": "Finish",
+            "cancel": "Cancel"
+        },
+        "steps": {
+        "step1": "General Info",
+        "step2": "Commercial Info",
+        "step3": "Contractual Info",
+        "step4": "Service Info",
+        "step5": "Resources Info",
+        "step6": "Documentation Info",
+        "step5Subtitle": "Associated roles and assignments",
+        "step6Subtitle": "Brand manual and access details"
+        },
+        "placeholders": {
+            "companyName": "Ex: MT AGENCY",
+            "website": "https://example.com",
+            "address": "123 STREET...",
+            "selectCity": "Select city...",
+            "selectCountryFirst": "Select country first",
+            "searchComponent": "SEARCH COMPONENT...",
+            "manualFile": "Select manual file"
+        },
+        "labels": {
+            "companyName": "Company Name",
+            "website": "Website",
+            "contractBudget": "Ad Budget",
+            "uploadGuidelines": "Upload guidelines file",
+            "selectFile": "Select file",
+            "clearSelection": "Clear Selection",
+            "selected": "Selected:",
+            "components": "components"
+        },
+        "sections": {
+            "generalInfo": "Basic Client Information",
+            "contractualInfo": "Contractual Client Information",
+            "serviceComponents": "Service Components",
+            "platforms": "Access and Platforms",
+            "commercialInfo": "Commercial Client Information",
+            "accountingInfo": "Accounting Client Information",
+            "primaryContact": "Key Contact Information - Primary",
+            "secondaryContact": "Key Contact Information - Secondary"
+        },
+        "table": {
+            "platform": "Platform",
+            "user": "User",
+            "password": "Password",
+            "email": "Email"
+        },
+        "fields": {
+            "clientType": "Client Type",
+            "sector": "Client Sector",
+            "nature": "Client Nature",
+            "country": "Country",
+            "countryHeadquarters": "Country (Headquarters)",
+            "city": "City",
+            "cityHeadquarters": "City (Headquarters)",
+            "address": "Client Physical Address",
+            "potential": "Potential",
+            "size": "Size",
+            "source": "Source",
+            "startDate": "Contract Start Date",
+            "endDate": "Contract End Date",
+            "duration": "Contract Duration (Days)",
+            "monthlyAmount": "Net Monthly Payment",
+            "brandManual": "Brand Manual",
+            "brandManualHelp": "Has the client provided guidelines?",
+            "clientName": "Client Name",
+            "idType": "Identification Type",
+            "idNumber": "Identification Number",
+            "phone": "Client Phone (Mobile)",
+            "billingEmail": "Billing Email Address",
+            "contactName": "Full Name",
+            "contactRole": "Role / Position",
+            "contactPhone": "Contact Phone (Mobile)",
+            "contactEmail": "Email Address",
+            "contactType": "Contact Type",
+            "contactCity": "Contact Location City",
+            "contactCharge": "Position / Charge",
+            "client": "Client *",
+            "clientPlaceholder": "Client name",
+            "planType": "Plan Type",
+            "objective": "Objective",
+            "accountDirector": "Account Director",
+            "trafficker": "Trafficker",
+            "designer": "Designer",
+            "serviceTechnology": "Technology Service",
+            "idc": "IDC",
+            "committeeStrategy": "Internal Strategy Committee",
+            "committeeBrand": "Brand Committee",
+            "committeeTraffic": "Traffic Committee",
+            "committeeCreation": "Creation Committee",
+            "committeeWebmaster": "Web Master Committee",
+            "committeeAlignment": "Alignment Committee",
+            "workshopBrand": "Strategic Brand Workshop",
+            "pmd": "Digital Marketing Plan (DMP)",
+            "brandContent": "Brand Marketing Digital Content",
+            "growthContent": "Growth Marketing Digital Content",
+            "automationMarketing": "Marketing Automation",
+            "emailMarketing": "Email Marketing Management",
+            "whatsappMarketing": "WhatsApp Marketing Management",
+            "socialMedia": "Social Media Management",
+            "landingPages": "Landing Pages Design",
+            "teleMarketing": "Telemarketing Management",
+            "socialAdsCampaigns": "Social Ads Campaign Management",
+            "googleAdsCampaigns": "Google Ads Campaign Management",
+            "ecommercePlatform": "eCommerce Platform",
+            "seo": "SEO",
+            "reportStrategy": "Digital Strategy Report",
+            "reportWebmaster": "Web Master Report",
+            "consultancy": "Brand Consultancy",
+            "crmTool": "CRM Management",
+            "entryDate": "Entry Date",
+            "mainContactName": "Main Contact - Name",
+            "mainContactEmail": "Main Contact - Email",
+            "mainContactPhone": "Main Contact - Phone",
+            "averageTicket": "Average Ticket",
+            "purchaseRecurrence": "Purchase recurrence in a year",
+            "customerLifetimeYears": "Average duration in years as a customer",
+            "ltv": "LTV",
+            "website": "Website",
+            "name": "Name",
+            "currency": "Currency",
+            "phonePrefix": "Prefix",
+            "extension": "Extension"
+        },
+        "messages": {
+            "catalogError": "Error loading catalog options.",
+            "missingFields": "Missing required fields.",
+            "creating": "Creating client...",
+            "createSuccess": "Client created successfully 🎉",
+            "createError": "Error completing registration"
+        }
+    },
+    "clientDetailPage": {
+        "loading": "Loading...",
+        "notFound": "Client not found.",
+        "backToList": "Back to list",
+        "registeredOn": "Registered on",
+        "buttons": {
+            "back": "Back",
+            "edit": "Edit",
+            "save": "Save",
+            "cancel": "Cancel"
+        },
+        "sections": {
+            "generalInfo": "General Information",
+            "mainContact": "Main Contact",
+            "team": "Assigned Team",
+            "committees": "Committees and Strategy",
+            "marketing": "Marketing and Content",
+            "campaigns": "Campaigns and Reports",
+            "integrations": "Integrations"
+        },
+        "fields": {
+            "select": "Select...",
+            "planType": "Plan Type",
+            "objective": "Objective",
+            "entryDate": "Entry Date",
+            "idc": "IDC",
+            "name": "Name",
+            "email": "Email",
+            "phone": "Phone",
+            "accountDirector": "Account Director",
+            "trafficker": "Trafficker",
+            "designer": "Designer",
+            "serviceTechnology": "Technology Service",
+            "committeeStrategy": "Strategy Committee",
+            "committeeBrand": "Brand Committee",
+            "committeeTraffic": "Traffic Committee",
+            "committeeCreation": "Creation Committee",
+            "committeeWebmaster": "Web Master Committee",
+            "committeeAlignment": "Alignment Committee",
+            "workshopBrand": "Brand Workshop",
+            "pmd": "DMP",
+            "socialMedia": "Social Media Management",
+            "teleMarketing": "Telemarketing",
+            "landingPages": "Landing Pages",
+            "socialAdsCampaigns": "Social Ads Campaign Management",
+            "googleAdsCampaigns": "Google Ads Campaign Management",
+            "yes": "Yes",
+            "no": "No"
+        },
+        "messages": {
+            "errorClient": "Client error.",
+            "errorCatalog": "Error loading catalog.",
+            "errorLoading": "Error loading information.",
+            "saving": "Saving changes...",
+            "errorSaving": "Error saving.",
+            "saveSuccess": "Changes saved successfully"
+        },
+        "integrations": {
+            "title": "Integrations",
+            "googleBusiness": "Google Business Profile",
+            "connect": "Connect",
+            "disconnect": "Disconnect",
+            "selectLocation": "Select a location",
+            "selectPlaceholder": "Select...",
+            "noCode": "No code",
+            "trackingIds": "Tracking IDs",
+            "ga4": "GA4 Property",
+            "gsc": "GSC Domain",
+            "googleAds": "Google Ads",
+            "metaAds": "Meta Ad Acc",
+            "metaPage": "Meta Page ID",
+            "instagram": "Instagram ID",
+            "credentials": "Credentials",
+            "access": "Access",
+            "add": "Add",
+            "platform": "Platform",
+            "userEmail": "User/Email",
+            "password": "Password",
+            "copy": "Copy",
+            "copied": "Copied",
+            "metaConnection": "Meta Connection",
+            "linkedInConnection": "LinkedIn Connection"
+        },
+        "budget": {
+            "consumed_real": "CONSUMED ADS BUDGET (REAL)",
+            "planned_consumption": "PLANNED CONSUMPTION",
+            "difference_vs_real": "Difference vs Real",
+            "investment_this_month": "Investment this month"
+        }
+    },
+    "common": {
+        "loading": "Loading...",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "close": "Close",
+        "confirm": "Confirm",
+        "search": "Search",
+        "filter": "Filter",
+        "clear": "Clear",
+        "back": "Back",
+        "next": "Next",
+        "previous": "Previous",
+        "submit": "Submit",
+        "refresh": "Refresh",
+        "actions": "Actions",
+        "details": "Details",
+        "yes": "Yes",
+        "no": "No"
+    },
+    "api": {
+        "errors": {
+            "unauthorized": "Not authorized",
+            "companyIdNotFound": "Could not determine user's company_id",
+            "ticketNotFound": "Ticket not found or no permissions",
+            "noEditPermission": "You don't have permissions to edit this ticket",
+            "missingFields": "Missing required fields",
+            "commentRequired": "Comment is required",
+            "internalError": "Internal server error"
+        },
+        "messages": {
+            "statusChanged": "Status changed from \"{oldStatus}\" to \"{newStatus}\" by {author}",
+            "autoApproved": "Ticket automatically approved by client after 2 days.",
+            "autoStatusChange": "Status automatically changed to \"{status}\" by {author}",
+            "systemAutomatic": "Automatic System",
+            "ticketUpdated": "Ticket updated"
+        }
+    },
+    "catalogAdmin": {
+        "title": "Component Management",
+        "subtitle": "System Master Configuration",
+        "newOption": "New Option",
+        "searchPlaceholder": "Type to search an option...",
+        "found": "FOUND",
+        "categories": "Categories",
+        "createTitle": "New Option",
+        "editTitle": "Update Record",
+        "location": "Location",
+        "order": "ORDER {priority}",
+        "namePlaceholder": "Ex: Multinational",
+        "status": {
+            "active": "ACTIVE",
+            "inactive": "INACTIVE"
+        },
+        "sections": {
+            "serviceArchitecture": "Service Architecture",
+            "globalStructure": "Global Process Structure",
+            "moduleConfig": "Module Configuration",
+            "configModules": "Configuration Modules"
+        },
+        "modules": {
+            "general": "GENERAL INFO",
+            "commercial": "COMMERCIAL INFO",
+            "contractual": "CONTRACTUAL INFO",
+            "serviceComponents": "SERVICE COMPONENTS",
+            "documentation": "DOCUMENTATION"
+        },
+        "modals": {
+            "hierarchy": "Component Hierarchy",
+            "identity": "Identity & Description",
+            "manager": "Operation Manager Role",
+            "team": "Team Roles",
+            "support": "Support Ticket Config",
+            "macroCategory": "Macro Category",
+            "category": "Category",
+            "subcategory": "Subcategory",
+            "priority": "Hierarchy Priority",
+            "singleSelect": "Single Select",
+            "componentName": "Component Name",
+            "detailedDescription": "Detailed Description",
+            "selectManager": "Select manager role",
+            "managerTooltip": "This role will be the commander of the component.",
+            "teamRolesTitle": "Team Roles",
+            "selectedCount": "{count} Selected",
+            "supportMotifs": "Support Motifs",
+            "addMotif": "Add Support Motif",
+            "motifPlaceholder": "Ex: Gateway error, Date change...",
+            "registeredMotifs": "Registered Motifs ({count})",
+            "noMotifs": "No support motifs added",
+            "motifTooltip": "Define motifs with default priority.",
+            "motifOrderTooltip": "Use the order field to freely define the position each case will have when creating tickets.",
+            "editDetail": "Edit Detail",
+            "newRecord": "New Record",
+            "serviceManagement": "SERVICE MANAGEMENT",
+            "masterCatalog": "MASTER CATALOG",
+            "renameCategory": "Rename Category",
+            "newCategory": "New Category",
+            "editEntity": "Edit {entity}",
+            "macroPlaceholder": "Ex. AGENDA",
+            "categoryPlaceholder": "Ex. CONSULTING",
+            "subcategoryPlaceholder": "Ex. PREPRODUCTION",
+            "bulkMetricsTitle": "Bulk metrics for this subcategory",
+            "metricsCountLabel": "metrics",
+            "metricLabel": "Metric",
+            "metricPlaceholder": "Ex. Leads generated",
+            "classLabel": "Class",
+            "typeLabel": "Type",
+            "sourceLabel": "Source",
+            "selectPlaceholder": "Select...",
+            "specifyTypePlaceholder": "Specify type...",
+            "specifySourcePlaceholder": "Specify source...",
+            "noMetricsRegistered": "No metrics registered",
+            "bulkMetricsHint": "When you save, these metrics are applied to all components in the subcategory.",
+            "kpiStepTitle": "Metrics",
+            "kpiStepDescription": "Define tracking metrics for this component",
+            "kpiEditingIndicator": "Editing indicator",
+            "kpiAddIndicator": "Add new indicator",
+            "kpiUpdateButton": "Update",
+            "kpiAddMetricButton": "Add metric",
+            "kpiRegisteredIndicators": "Registered indicators - {count}",
+            "kpiNoIndicatorsYet": "No indicators yet",
+            "actionsLabel": "Actions",
+            "singleModeExclusive": "Exclusive",
+            "singleModeMultiple": "Multiple",
+            "selectionModeSingleTitle": "Mode: Single selection",
+            "selectionModeMultipleTitle": "Mode: Multiple selection",
+            "componentNamePlaceholder": "Ex. WELCOME INITIAL MEETING",
+            "descriptionPlaceholder": "Describe the scope and objective of this service component...",
+            "optionPlaceholder": "Ex: Multinational"
+        },
+        "fields": {
+            "name": "Descriptive Name",
+            "priority": "Priority Order"
+        },
+        "categoryLabels": {
+            "client_type": "Client Type",
+            "sector": "Sectors",
+            "nature": "Natures",
+            "id_type": "ID Types",
+            "contact_type": "Contact Types",
+            "tier": "Tiers / Potential",
+            "size": "Sizes",
+            "source": "Sources",
+            "internal_role": "Internal Roles",
+            "external_role": "External Roles",
+            "plan_type": "Plan Types",
+            "objective": "Objectives",
+            "service_technology": "Technology / Modules",
+            "automation_tool": "Automation Tools",
+            "crm_tool": "CRM",
+            "ecommerce_platform": "E-com Platforms",
+            "ad_platform": "Ads Platforms",
+            "google_ads_campaigns": "Google Ads Campaigns",
+            "service_components": "Service Components",
+            "client_metrics": "Client Metrics / KPIs",
+            "currency": "Currencies",
+            "country": "Countries",
+            "city": "Cities",
+            "platform": "Platforms (Accounts)",
+            "phone_prefix": "Phone Prefixes",
+            "tipo_persona": "Person Type",
+            "external_charge": "External Charge",
+            "nivel_contacto": "Contact Level"
+        },
+        "buttons": {
+            "save": "Save",
+            "create": "Create Option",
+            "update": "Update",
+            "first": "Create first record",
+            "addOption": "Add Option",
+            "newCategory": "New Category",
+            "addComponent": "Add Component",
+            "sortByPriority": "Sort by priority",
+            "cancel": "Cancel",
+            "delete": "Delete",
+            "continue": "CONTINUE",
+            "back": "Back",
+            "finish": "FINISH REGISTRATION",
+            "saveAll": "SAVE ALL"
+        },
+        "messages": {
+            "noResults": "No active records",
+            "empty": "No options available in this category",
+            "confirmDelete": "Are you sure you want to delete this option?",
+            "saveSuccess": "Saved successfully",
+            "deleteSuccess": "Deleted successfully",
+            "loadError": "Error loading catalog",
+            "updateSuccess": "Subcategory configuration updated",
+            "updateError": "Error updating subcategory",
+            "deactivated": "Deactivated",
+            "activated": "Activated",
+            "statusError": "Error changing status",
+            "connectionError": "Connection error",
+            "networkError": "Network error",
+            "createSuccess": "Created successfully",
+            "saveError": "Error saving",
+            "categoryDeleted": "Category deleted successfully",
+            "categoryDeleteError": "Error deleting category",
+            "loadingComponents": "Loading components...",
+            "noComponents": "No components in this category",
+            "confirmDeleteSpecific": "Are you sure you want to delete \"{name}\"?",
+            "confirmDeleteGroup": "Are you sure you want to delete the category \"{name}\" and all its components?",
+            "confirmDeleteFunction": "Are you sure you want to delete the function \"{name}\" and all its categories?",
+            "confirmDeleteSubcategory": "Are you sure you want to delete the subcategory \"{name}\" and its components?",
+            "motifExists": "This motif already exists",
+            "motifsSorted": "Support cases sorted by priority",
+            "selectPriority": "Select at least one priority",
+            "metricRequired": "Metric is required",
+            "classRequired": "Select a class",
+            "bulkKpiSyncSummary": "Done. Added: {created}, removed: {deleted}, already assigned: {repeated}.",
+            "bulkKpiSyncNoNew": "No new metrics due to duplicates in: {components}",
+            "loading": "Loading...",
+            "saved": "Saved"
+        }
+    },
+    "roleComponents": {
+        "title": "Roles & Components",
+        "subtitle": "Manage relationships between roles and services",
+        "newRole": "New Role",
+        "internalRoles": "Internal Roles ({count})",
+        "searchRole": "Search role...",
+        "noRoles": "No roles available",
+        "assignedComponents": "{count} components assigned",
+        "selectRole": "Select a Role",
+        "selectRoleDesc": "Choose a role from the left panel to view and edit assigned service components",
+        "selectedComponents": "{selected} of {total} components selected",
+        "saveChanges": "Save Changes",
+        "searchComponent": "Search component...",
+        "selectAll": "Select all",
+        "clear": "Clear",
+        "editRole": "Edit Role",
+        "roleConfig": "Internal role configuration",
+        "roleName": "Role Name *",
+        "roleNamePlaceholder": "Ex. ACCOUNT DIRECTOR",
+        "description": "Description (optional)",
+        "descriptionPlaceholder": "Role description...",
+        "createRole": "Create Role",
+        "messages": {
+            "loadError": "Error loading data",
+            "connectionError": "Connection error",
+            "savingAssignments": "Saving assignments...",
+            "assignmentsSaved": "Assignments saved successfully",
+            "saveError": "Error saving",
+            "nameRequired": "Name is required",
+            "savingRole": "Saving role...",
+            "roleUpdated": "Role updated",
+            "roleCreated": "Role created",
+            "confirmDelete": "Are you sure you want to delete role \"{name}\"? This action will remove all its assignments.",
+            "deletingRole": "Deleting role...",
+            "roleDeleted": "Role deleted",
+            "deleteError": "Error deleting"
+        }
+    },
+    "selectMetaPage": {
+        "title": "Select a Facebook Page",
+        "subtitle": "Choose the page you want to connect with this client for analytics and management.",
+        "loading": "Loading pages...",
+        "error": "Error loading pages. Please try again.",
+        "retryButton": "Retry",
+        "noPages": "No Facebook pages found.",
+        "permissionsTip": "Make sure you have granted the necessary permissions to our app.",
+        "backButton": "Back to Client",
+        "connectSuccess": "Page connected successfully",
+        "connectError": "Error connecting page",
+        "selectButton": "Select",
+        "instagramConnected": "Instagram Connected"
+    },
+    "rolePage": {
+        "loading": "Loading Catalog...",
+        "title": "Role Catalog",
+        "rolesCount": "{count} ACTIVE ROLES",
+        "subtitle": "System Permission Structure",
+        "searchPlaceholder": "SEARCH ROLE...",
+        "newRole": "New Role",
+        "sectionTitle": "System and Internal Roles",
+        "noRoles": "No roles found",
+        "deleteModal": {
+            "title": "Delete Profile?",
+            "description": "This action will permanently delete the role. Users associated with this profile could lose critical access.",
+            "cancel": "CANCEL",
+            "confirm": "DELETE ROLE"
+        },
+        "card": {
+            "active": "ACTIVE",
+            "inactive": "INACTIVE",
+            "system": "SYSTEM",
+            "noDescription": "NO DESCRIPTION AVAILABLE FOR THIS PROFILE.",
+            "predefined": "PREDEFINED",
+            "custom": "CUSTOM"
+        },
+        "messages": {
+            "loadError": "Error loading roles",
+            "deleteSuccess": "Role deleted successfully",
+            "deleteError": "Error deleting the role"
+        }
+    },
+    "funnels": {
+        "title": "Funnels & Return on Investment",
+        "selectClient": "Select a client to view their funnels and ROI",
+        "roi": {
+            "title": "Return on Investment",
+            "ltv": "LTV",
+            "newRevenue": "New Revenue",
+            "roiTotal": "ROI (Total)",
+            "roasAds": "ROAS (Ads)",
+            "whatIs": "What is {type}?",
+            "roiDesc": "ROI (Return on Investment) in digital marketing is an indicator that measures the profitability of an investment in digital campaigns or actions. It is calculated by comparing the gain obtained against the money invested, typically with the formula: (Revenue – Investment) / Investment × 100. It allows knowing if a strategy (such as advertising on Meta, Google Ads, or email marketing) is actually generating benefits and how efficient the budget used is.",
+            "roasDesc": "ROAS (Return on Ad Spend) in digital marketing is an indicator that measures how much revenue is generated for every dollar invested specifically in paid advertising. It is calculated with the formula: Revenue attributed to advertising / Advertising investment. For example, a ROAS of 4 means that for every $1 invested in ads, $4 in sales were generated. It is useful for evaluating the direct efficiency of campaigns on platforms like Google Ads or Meta Ads.",
+            "videoExplainer": "Explanatory Video",
+            "watchOnYoutube": "Watch on YouTube"
+        },
+        "totals": {
+            "title": "Totals — All Channels",
+            "invested": "Invested",
+            "reach": "Reach",
+            "clicks": "Clicks",
+            "conversions": "Conversions",
+            "effectiveLeads": "Effective Leads",
+            "sales": "Sales (Closed)",
+            "cost": "Cost",
+            "vsMarket": "{label} vs Market",
+            "aboveAverage": "Above average",
+            "belowAverage": "Below average",
+            "market": "Market",
+            "ctrLabel": "CTR",
+            "convRate": "% Conv",
+            "qualityRate": "% Quality",
+            "closeRate": "% Close"
+        },
+        "channels": {
+            "googleAds": "GOOGLE ADS",
+            "meta": "META",
+            "seo": "SEO",
+            "searchNetwork": "Search Network",
+            "facebookInstagram": "Facebook / Instagram",
+            "organicSearch": "Google Organic Search",
+            "total": "TOTALS"
+        },
+        "steps": {
+            "reach": "Reach",
+            "impressions": "Impressions",
+            "clicks": "Clicks",
+            "visits": "Visits",
+            "conversions": "Conversions",
+            "leads": "Leads",
+            "effectiveLeads": "Effective Leads",
+            "qualified": "Qualified",
+            "sales": "Sales",
+            "closed": "Closed"
+        },
+        "months": {
+            "1": "January",
+            "2": "February",
+            "3": "March",
+            "4": "April",
+            "5": "May",
+            "6": "June",
+            "7": "July",
+            "8": "August",
+            "9": "September",
+            "10": "October",
+            "11": "November",
+            "12": "December"
+        },
+        "costPerConv": "Cost/Conv",
+        "config": {
+            "title": "Configure {channel}",
+            "metrics": "Channel Metrics",
+            "save": "Save",
+            "saving": "Saving...",
+            "cancel": "Cancel"
+        }
+    },
+    "chatbotPage": {
+        "title": "AI Assistant",
+        "subtitle": "Growth Hub conversational assistant for customer support and service.",
+        "context": {
+            "title": "Context to be sent",
+            "description": "These values are attached automatically with each request.",
+            "loading": "Loading your context...",
+            "company": "Company",
+            "user": "User",
+            "email": "Email",
+            "companyCode": "Company code",
+            "notAvailable": "Not available"
+        },
+        "form": {
+            "title": "Request details",
+            "description": "Write the request name and description. The conclusion is generated as a draft and can be edited.",
+            "requestName": "Request name",
+            "requestNamePlaceholder": "Example: Access issue in dashboard reports",
+            "requestDescription": "Request description",
+            "requestDescriptionPlaceholder": "Describe the issue, impact, and expected result.",
+            "conclusion": "Conclusion",
+            "conclusionPlaceholder": "Generated conclusion preview",
+            "regenerate": "Regenerate conclusion",
+            "hint": "The assistant responds directly from the app to reduce latency.",
+            "send": "Send to assistant",
+            "sending": "Sending..."
+        },
+        "messages": {
+            "validation": "Please complete request name and description.",
+            "sendSuccess": "Message sent to the assistant successfully.",
+            "sendError": "The assistant could not generate a response."
+        }
+    }
+}

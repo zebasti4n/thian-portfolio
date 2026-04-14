@@ -1,0 +1,276 @@
+{
+  "name": "Bot Atencion Cliente - Importable",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "agente-atencion-cliente",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "Webhook_Trigger",
+      "name": "Webhook Trigger",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -900,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "request",
+              "name": "request",
+              "type": "object",
+              "value": "={{ $json.body?.request || {} }}"
+            },
+            {
+              "id": "prompt",
+              "name": "prompt",
+              "type": "object",
+              "value": "={{ $json.body?.prompt || {} }}"
+            },
+            {
+              "id": "request_id",
+              "name": "request_id",
+              "type": "string",
+              "value": "={{ $json.body?.request?.request_id || ('TK-' + $now.format('yyyyMMddHHmmss')) }}"
+            },
+            {
+              "id": "locale",
+              "name": "locale",
+              "type": "string",
+              "value": "={{ $json.body?.request?.locale || 'es' }}"
+            },
+            {
+              "id": "message",
+              "name": "message",
+              "type": "string",
+              "value": "={{ $json.body?.request?.message?.raw || '' }}"
+            },
+            {
+              "id": "assistant_from_api",
+              "name": "assistant_from_api",
+              "type": "object",
+              "value": "={{ $json.body?.assistant || null }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "Normalize_Input",
+      "name": "Normalize Input",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.3,
+      "position": [
+        -640,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "history_text",
+              "name": "history_text",
+              "type": "string",
+              "value": "={{ ($json.request?.conversation?.history || []).map((item) => `${item.role === 'assistant' ? 'Asistente' : 'Usuario'}: ${item.content}`).join('\\n') }}"
+            },
+            {
+              "id": "ai_user_message",
+              "name": "ai_user_message",
+              "type": "string",
+              "value": "={{ 'Historial reciente:\\n' + (($json.history_text || 'Sin historial previo')) + '\\n\\nUltimo mensaje del usuario:\\n' + ($json.message || '') + '\\n\\nDevuelve exclusivamente JSON valido con el contrato solicitado en prompt.response_contract.' }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "Build_Conversation_Context",
+      "name": "Build Conversation Context",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.3,
+      "position": [
+        -380,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "conversation",
+        "messages": {
+          "values": [
+            {
+              "role": "system",
+              "content": "={{ $json.prompt?.system || 'You are a helpful customer support assistant. Return only valid JSON.' }}"
+            },
+            {
+              "role": "user",
+              "content": "={{ $json.ai_user_message }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 2.1,
+      "position": [
+        -120,
+        300
+      ],
+      "id": "OpenAI_Agent",
+      "name": "OpenAI Agent",
+      "credentials": {
+        "openAiApi": {
+          "id": "uBBHuNOcXpewpZhb",
+          "name": "OpenAi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "assistant",
+              "name": "assistant",
+              "type": "object",
+              "value": "={{ JSON.parse($json.response) }}"
+            },
+            {
+              "id": "reply",
+              "name": "reply",
+              "type": "string",
+              "value": "={{ JSON.parse($json.response).reply }}"
+            },
+            {
+              "id": "summary",
+              "name": "summary",
+              "type": "string",
+              "value": "={{ JSON.parse($json.response).summary }}"
+            },
+            {
+              "id": "intent",
+              "name": "intent",
+              "type": "string",
+              "value": "={{ JSON.parse($json.response).intent }}"
+            },
+            {
+              "id": "priority",
+              "name": "priority",
+              "type": "string",
+              "value": "={{ JSON.parse($json.response).priority }}"
+            },
+            {
+              "id": "needs_human",
+              "name": "needs_human",
+              "type": "boolean",
+              "value": "={{ JSON.parse($json.response).needs_human }}"
+            },
+            {
+              "id": "next_actions",
+              "name": "next_actions",
+              "type": "array",
+              "value": "={{ JSON.parse($json.response).next_actions }}"
+            },
+            {
+              "id": "confidence",
+              "name": "confidence",
+              "type": "number",
+              "value": "={{ JSON.parse($json.response).confidence }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "Parse_AI_Response",
+      "name": "Parse AI Response",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.3,
+      "position": [
+        140,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ {\n  \"success\": true,\n  \"request_id\": $('Normalize Input').item.json.request_id,\n  \"assistant\": $json.assistant,\n  \"reply\": $json.reply,\n  \"ticket\": {\n    \"id_ticket\": $('Normalize Input').item.json.request_id,\n    \"respuesta_ia\": $json.reply,\n    \"summary\": $json.summary,\n    \"intent\": $json.intent,\n    \"priority\": $json.priority,\n    \"needs_human\": $json.needs_human,\n    \"next_actions\": $json.next_actions,\n    \"confidence\": $json.confidence,\n    \"estado\": \"respondido\"\n  }\n} }}",
+        "options": {}
+      },
+      "id": "Webhook_Response",
+      "name": "Webhook Response",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        400,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook Trigger": {
+      "main": [
+        [
+          {
+            "node": "Normalize Input",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalize Input": {
+      "main": [
+        [
+          {
+            "node": "Build Conversation Context",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Conversation Context": {
+      "main": [
+        [
+          {
+            "node": "OpenAI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Agent": {
+      "main": [
+        [
+          {
+            "node": "Parse AI Response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse AI Response": {
+      "main": [
+        [
+          {
+            "node": "Webhook Response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

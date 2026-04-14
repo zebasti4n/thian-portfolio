@@ -1,0 +1,75 @@
+# ===============================
+# Node / Next
+# ===============================
+node_modules/
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# ===============================
+# Logs
+# ===============================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+crash-analysis.log
+
+# ===============================
+# OS / Editor
+# ===============================
+.DS_Store
+.idea
+.vscode
+.vercel
+
+# ===============================
+# Environment variables (IMPORTANT)
+# ===============================
+.env
+.env.*
+!.env.example
+!.env.staging.example
+!.env.production.example
+
+# ===============================
+# Testing / scripts temporales
+# ===============================
+coverage/
+test-*.js
+check-*.js
+assess-*.js
+fix-*.js
+execute-*.js
+health-check.js
+robust-server.js
+server-status.js
+seed-*.js
+setup-database.js
+verify-*.js
+
+# ===============================
+# SQL temporales
+# ===============================
+direct-*.sql
+minimal-*.sql
+simple-*.sql
+check-*.sql
+fix-*.sql
+
+# ===============================
+# Backups
+# ===============================
+*-backup.*
+package-backup.json
+
+# ===============================
+# OpenNext / Cloudflare
+# ===============================
+.open-next/
+.wrangler/
+functions/
+database/08-client-metrics.sql
